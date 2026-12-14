@@ -1,0 +1,334 @@
+DUKAANPILOT ORGANIC GROWTH OS
+STEP 2 (V4): DEEP COMPETITOR RESEARCH REPORT — INDIA
+(Final Audit-Corrected Revision — Pending Independent Approval)
+
+Research & Access Date: 14 December 2026
+Status: STEP 2 (V4) COMPLETE — PENDING INDEPENDENT APPROVAL (Not yet approved or locked; Step 3 has not started)
+Authoritative DukaanPilot Baseline: December 2026 PRD (DUKAANPILOT_PRD_AND_FEATURE_LIST.md, Room v9, 17 tables — directly inspected in this session) + Approved Step 1 Product Intelligence Report (9.3/10, locked 14 Dec 2026).
+Evidence Rules Applied:
+- Verified Facts, Analyst Inferences / Hypotheses, and Unverified / Unavailable Claims are strictly separated throughout.
+- Zero invented downloads, revenue, market size, or keyword search volumes.
+- Zero cross-competitor reference contamination (every competitor attribute is verified solely against its own official source or marked "Not verified").
+- Unknown features in the Comparison Matrix are labeled "Not verified", never "Not available".
+- Screenshot observations and live founder-tested behaviours are kept strictly separate from PRD code-level documentation.
+
+================================================================================
+SECTION 1: COMPETITOR CLASSIFICATION & UPDATED COMPARISON MATRIX
+================================================================================
+
+1A. Top 5 Direct Competitors in India (Verified Facts — Checked 14 Dec 2026)
+Selection Criterion (Analyst Inference): Android mobile-first apps targeting Indian Kirana stores, general stores, and small retailers with combined Billing + Inventory + Customer/Party Khata capabilities.
+
+1. Vyapar (in.android.vyapar) — Simply Vyapar Apps Pvt Ltd
+   - Play Store: 4.9 star | Downloads: 1Cr+ | Review count: Not verified (not in retrieved snippet) | Category: Business | Updated: 9 Dec 2026.
+   - Source: https://play.google.com/store/apps/details?id=in.android.vyapar&hl=en_IN (Accessed 14 Dec 2026)
+
+2. myBillBook (com.valorem.flobooks) — Valorem Stack Pvt Ltd (FloBiz)
+   - Play Store: 4.4 star | Downloads: 1Cr+ | Review count: Not verified (not in retrieved snippet) | Category: Business | Updated: 1 Dec 2026.
+   - Source: https://play.google.com/store/apps/details?id=com.valorem.flobooks&hl=en_IN (Accessed 14 Dec 2026)
+
+3. Swipe (in.swipe.app) — Swipe Billing, Invoicing, Inventory, Payments
+   - Play Store: 5.0 star | Reviews: 15.9K | Downloads: 10L+ | Category: Business | Updated: 10 Dec 2026.
+   - Source: https://play.google.com/store/apps/details?id=in.swipe.app&hl=en_IN (Accessed 14 Dec 2026)
+
+4. Khatabook (com.vaibhavkalpe.android.khatabook) — ADJ Utility Apps Pvt Ltd
+   - Play Store: 4.4 star | Reviews: 5.94L | Downloads: 10Cr+ | Contains ads | Category: Finance | Updated: 2 Dec 2026 (India listing).
+   - Scope: Evolved from Khata ledger into Khata + GST/non-GST billing + inventory + UPI QR + NBFC business loans.
+   - Source: https://play.google.com/store/apps/details?id=com.vaibhavkalpe.android.khatabook&hl=en_IN (Accessed 14 Dec 2026)
+
+5. OkCredit (in.okcredit.merchant)
+   - Play Store: 4.4 star | Reviews: 433K | Downloads: 10M+ (1Cr+) | Updated: 11 Dec 2026.
+   - Scope: Evolved from udhaar ledger into Khata + Kacha/Pakka/GST billing + stock management (paid tier) + BHIM UPI + NBFC business loans.
+   - Sources: https://play.google.com/store/apps/details?id=in.okcredit.merchant&hl=en_IN | https://play.google.com/store/apps/details?id=in.okcredit.merchant&hl=es_CR (Accessed 14 Dec 2026)
+
+Emerging Offline Niche Direct Competitors (Verified Directly From Play Store Listings, 14 Dec 2026):
+- Bill Book: Billing & Budget / ShopFolio (com.yaaa.budgettracker; Updated 7 Aug 2026):
+  Play listing verifies: 100% offline, two workspaces (Shop Management + Budget Tracking), GST A4 PDF invoices, phone camera barcode scanning, Bluetooth thermal printer support, WhatsApp invoice sharing, buyers/orders/dues tracking, JSON backup, device-to-device sync, PIN lock, 7 languages (including Hindi). Rating/downloads: Not verified.
+  Source: https://play.google.com/store/apps/details?id=com.yaaa.budgettracker (Accessed 14 Dec 2026)
+- Kirana Store Billing & Stock (com.app.kiaranastore; Updated 5 Dec 2026):
+  Play listing verifies: Offline billing, stock/inventory with low-stock alerts, udhaar khata, camera barcode scanning, cash/UPI/card/udhaar payments, PDF/WhatsApp bill sharing, sales reports/estimated profit, backup & restore, Play Data Safety declares "No data collected." Rating/downloads: Not verified.
+  Source: https://play.google.com/store/apps/details?id=com.app.kiaranastore&hl=en (Accessed 14 Dec 2026)
+
+1B. Important Indirect Competitors & Alternatives (Strict Separation)
+- Paper Bahi Khata + Physical Calculator (Analyst Inference): Habitual offline default in Indian Kirana shops; exact adoption share Not verified.
+- WhatsApp Business (Analyst Inference): Used informally for chat pre-orders, handwritten bill photos, and manual udhaar follow-ups; exact usage share Not verified.
+- MargBooks (com.margbooks) / Marg ERP & TallyPrime — Borderline Direct / ERP-Companion Indirect Alternative (Verified Facts + Feature-Level Justification):
+  * MargBooks Play Store (3.0 star, Updated 11 Dec 2026; download count Not verified) lists Kirana & Grocery Stores, camera barcode billing, GST/non-GST bills (with HSN/SAC), inventory, party ledger, WhatsApp sharing, and GST reports (GSTR-1, GSTR-4, GSTR-9 for return preparation).
+  * Feature-Level Justification (Analyst Inference): Despite mobile billing overlap, MargBooks centers on full double-entry ERP accounting (Balance Sheet, P&L, Journals, Contra Entries, financial year configuration, branch/batch ERP inventory, Marg ERP licensing), making it an ERP companion for wholesalers, pharma, and multi-branch traders rather than a lightweight solo-Kirana app.
+  * TallyPrime (Verified Directly From Official Tally Solutions India Pricing, Updated 3 Dec 2026): Desktop-first accounting software; Silver (single user) rental ₹750/month + 18% GST (or ₹8,100/year + 18% GST, effective ₹675/month) or Lifetime license ₹22,500 + 18% GST (includes 1-year TSS; renewal ₹4,500 + GST/year); Gold (multi-user LAN) rental ₹2,250/month + 18% GST or Lifetime ₹67,500 + 18% GST.
+  * Sources: https://play.google.com/store/apps/details?id=com.margbooks&hl=en_IN | https://tallysolutions.com/buy-tally/ | https://tallysolutions.com/business-guides/tallyprime-total-cost-of-ownership-india/ (Updated 3 Dec 2026; Accessed 14 Dec 2026)
+- UPI Merchant Apps (PhonePe Business, Paytm for Business, BharatPe) (Analyst Inference): Payment acceptance/collection tracking only; no inventory or Pakka PDF invoicing.
+
+1C. Updated Competitor Comparison Matrix (Zero Cross-Competitor Contamination)
+Rule: Every cell is verified ONLY against that specific product's official Play Store listing, official website, or DukaanPilot's December 2026 PRD. Unconfirmed items are strictly labeled "Not verified".
+
+| Feature / Attribute | Vyapar | myBillBook | Swipe | Khatabook | OkCredit | DukaanPilot (Dec 2026 PRD — Room v9) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Offline support | Yes (official site states offline billing & local storage; cloud sync when online) | Not verified (official Android page describes automatic sync when connected to internet; standalone offline Android scope not explicitly verified) | Not verified (official Swipe blog claims offline billing with sync indicators; SoftwareSuggest summary cites missing offline; not independently tested) | Yes (official website states available in offline & online mode) | Yes (official Play listing & website state works offline with cloud backup) | Yes — Core shop operations offline-first (INTERNET used for AdMob & UMP consent) |
+| Billing & GST Scope | Yes — GST/non-GST bills, e-Invoice & e-Way bill (Play listing); GSTR reports (site); direct GST return filing & HSN/SAC: Not verified | Yes — GST/non-GST bills, e-Invoice, e-Way bill, GSTR-1/3B reconciliation & CA report share (Play listing); direct portal filing & HSN/SAC: Not verified | Yes — Unlimited GST/non-GST bills, e-Invoice, e-Way bill, HSN reports, GSTR-1/3B reports & claims direct GST return filing (Play listing) | Yes — GST & non-GST bills (Play listing); HSN/SAC, e-Way bill, e-Invoice & GSTR filing: Not verified | Yes — Kacha/Pakka/GST bills (on ₹75/30d plan); HSN/SAC, e-Way bill, e-Invoice & GSTR filing: Not verified | Yes — POS cart, customRate override, CGST/SGST + GSTIN, Pakka PDF; IGST, HSN/SAC, e-Invoice, e-Way bill & GSTR filing: Not documented in PRD |
+| Inventory | Yes | Yes (multi-godown, batch/serial, low-stock alerts) | Yes (stock in/out, batch/expiry, serial, multi-warehouse) | Yes (stock in/out, low-stock tracking) | Yes (Manage Stocks — unlocked on ₹75/30d Ads Free++ plan) | Yes (whole-number packaged RETAIL/BULK tiers in Room v9, stock ledger, reserved stock) |
+| Khata | Yes (receivables/payables & payment reminders) | Yes (party balances, dues tracking & collections) | Yes (customer party ledger, receivables & reminders) | Yes (core Bahi Khata + WhatsApp/SMS reminders) | Yes (core customer/supplier ledger + auto reminders) | Yes (Customer Khata; Advance Credit & Cancelled invoice reversal founder-tested in live v1.1; 1-tap WA reminder not in PRD) |
+| Supplier management | Yes (payables & Purchase Order generator) | Yes (vendor management, purchases & supplier payments) | Yes (vendor party ledger, purchases & POs) | Not verified (purchase reports stated on site; dedicated supplier ledger/POs not verified) | Yes (supplier ledger & payments; POs/returns Not verified) | Yes (Supplier Ledger, Auto Restock POs, idempotent receiving, Supplier Returns) |
+| Barcode | Yes (barcode scanning & bulk barcode generation) | Yes (generate, print & scan barcodes) | Yes (scan & generate barcodes) | Not verified (listed as user feature request on AppTally) | Not verified | Not documented in PRD |
+| Thermal printing | Not verified (A4/A5 cited in Play review; site says Printer-Compatible; thermal not verified) | Not verified (A4 & label barcode printer cited on pricing page; thermal receipt not verified) | Yes (A4, A5 & thermal printer formats on Play listing) | Not verified | Not verified | Not documented in PRD (Android Print Manager documented) |
+| Cloud sync | Yes (multi-device sync & auto backup) | Yes (auto-sync across unlimited devices on cloud servers) | Yes (automatic cloud backup & mobile-web sync) | Yes (real-time sync across mobile & desktop) | Yes (real-time cloud backup; multi-device on ₹75/30d plan) | Not documented in PRD (local encrypted ZIP/JSON backup with AES-256-GCM + SHA-256) |
+| Staff roles | Yes (Secondary Admin, Salesman, Biller, Accountant, Stock Keeper via Sync & Share) | Yes (staff roles, staff access, approvals & attendance) | Yes (add staff, assign roles & control access) | Partial (official site mentions staff access; granular role permissions Not verified) | Not verified (multi-device login with same number on ₹75/30d plan) | Not documented in PRD (single-device PBKDF2 App Lock PIN) |
+| Pricing | Free basic mobile; Annual only: Mobile ₹699–₹799/yr +18% GST; Desktop ₹3,799–₹4,799/yr +GST (No monthly checkout) | Official web annual: Plus ₹3,490/yr (₹291/mo eq.), Pro ₹3,990/yr (₹333/mo eq.); Monthly checkout: FAQ states starts ₹349/mo (per-tier monthly checkout Not verified) | Free lifetime basic; Paid checkout vs. annual frequency Not verified (site shows ₹233–₹250/mo; Swipe blog cites ₹1,299/yr) | Free core + ads + NBFC Loans (15–24% interest, India Play listing) + Khatabook Coins (subscription tiers Not verified) | 30-day cycle: Free (ads + user-reported 2 tx/day cap); ₹30/30d (ads); ₹75/30d (ad-free + billing/stock); ₹99/30d (SMS); Annual plans Not listed | Free + AdMob (Adaptive Banner + App Open Ad with 4h TTL / 10m cooldown; paid tier not in PRD) |
+| Mandatory login | Not verified for free offline mobile use (OTP/email login required on web/checkout) | Not verified (cloud account sign-up shown on site; offline guest mode not tested) | Not verified for all features (mobile number login required for cloud sync/recovery; local-only mode without login not verified) | Not verified for all features (phone-number +91 onboarding shown on site; offline use without prior login not verified) | Not verified for all features (phone login used for cloud restore/multi-device; initial entry without login not verified) | No (no mandatory cloud login per PRD) |
+
+================================================================================
+SECTION 2: CORRECTED PRICING COMPARISON
+================================================================================
+
+Strict Separation: Monthly Checkout Price vs. Annual Subscription Price vs. Annual Price Expressed as Monthly Equivalent (All checked 14 Dec 2026).
+
+1. Vyapar (Verified via IncBusiness 13 Dec 2026 & ScaleSaathi 18 Nov 2026 checks of official vyaparapp.in/pricing)
+   - Free Tier: Lifetime free basic mobile plan; 7-day free trial on PC.
+   - Monthly Checkout Price: Not offered (Vyapar sells 1-year and 3-year licenses only).
+   - Annual Subscription Price (pre-GST; +18% GST added at checkout):
+     * Mobile Silver: ₹699/year (₹824.82 incl. GST) | 3-year: ₹1,499 (+GST)
+     * Mobile Gold: ₹799/year (+GST) | 3-year: ₹1,699 (+GST)
+     * Desktop Silver: ₹3,799/year (+GST) | Desktop Gold: ₹4,099/year (+GST)
+     * Desktop + Mobile Silver: ₹4,399/year (+GST) | Gold: ₹4,799/year (+GST)
+   - Annual Price Expressed as Monthly Equivalent:
+     * Desktop + Mobile Silver: ₹366.58/month eq. | Gold: ₹399.92/month eq. (3-year Gold: ₹274.97/month eq.)
+   - Sources: https://incbusiness.in/rate-card/vyapar (13 Dec 2026) | https://scalesaathi.in/guides/vyapar-price-india/ (Accessed 14 Dec 2026)
+
+2. myBillBook (Verified from official mybillbook.in/pricing-plans & Play Store listing, 14 Dec 2026)
+   - Free Tier: Free mobile app plan / trial stated on official site; third-party tracker (AI Dukan, 13 Apr 2026) reports a 50 invoices/month cap on Free (not confirmed on official pricing page — Not independently verified).
+   - Monthly Checkout Price:
+     * Official FAQ on mybillbook.in/pricing-plans states: "myBillBook is available on both monthly and yearly subscriptions... Our basic plan starts at Rs. 349/month."
+     * HOWEVER, current official pricing cards (Plus, Pro, Pro Max) default to annual billing, and exact live monthly checkout prices per tier (and which tier maps to ₹349/month) are Not verified without live checkout inspection.
+     * Conflicting third-party figure (AI Dukan, 13 Apr 2026): Lists monthly checkout as Premium ₹399/month and Pro ₹799/month (+18% GST) using different tier names.
+   - Annual Subscription Price & Monthly Equivalent (Official mybillbook.in/pricing-plans):
+     * Plus: ₹3,490/year billed annually (expressed as ₹291/month equivalent; crossed-out ₹403/mo, ₹4,833/yr).
+     * Pro: ₹3,990/year billed annually (expressed as ₹333/month equivalent; crossed-out ₹665/mo, ₹7,982/yr).
+     * Pro Max: Starts at ₹570/month equivalent billed annually (exact annual checkout total not displayed in snippet — Not verified).
+   - Listing Discrepancy Flag: Play Store description still mentions a "Silver plan at ₹399/year (₹33/month)", which conflicts with the official website pricing cards and Play Store user complaints requesting an affordable annual plan.
+   - Sources: https://mybillbook.in/pricing-plans | https://play.google.com/store/apps/details?id=com.valorem.flobooks&hl=en_IN | https://aidukan.in/mybillbook-price-india/ (Accessed 14 Dec 2026)
+
+3. Swipe (Verified from official getswipe.in pages & SoftwareSuggest, 14 Dec 2026)
+   - Free Tier: Lifetime free mobile + web plan for unlimited basic invoices, purchases, stock, and party ledger (per official FAQ on getswipe.in/pricing-comparison).
+   - Monthly Checkout Price vs. Annual Subscription Price — AMBIGUITY EXPLICITLY FLAGGED:
+     * Official comparison page (getswipe.in/pricing-comparison) displays Swipe basic plan at ₹233/month and a multi-device comparison row at ₹250/month (inc. tax), WITHOUT specifying whether these are monthly checkout prices or annual-billing monthly equivalents.
+     * Official Swipe blog (21 Jul 2026) lists Swipe's entry paid plan as ₹1,299/year (annual subscription).
+     * Third-party directory (SoftwareSuggest, 8 Sep 2025) lists Swipe PRO at ₹250/month and Swipe JET at ₹350/month (billing frequency unspecified).
+     * Verdict: Exact current live monthly checkout price vs. annual subscription price for Swipe paid plans is Not verified (interactive checkout page getswipe.in/pricing was not directly rendered).
+   - Sources: https://getswipe.in/pricing-comparison | https://getswipe.in/blog/collections/affordable-gst-billing-software-small-retail-india (21 Jul 2026) | https://www.softwaresuggest.com/swipe-billing (8 Sep 2025)
+
+4. Khatabook (Verified from India-specific Google Play listing hl=en_IN, accessed 14 Dec 2026)
+   - Core App Pricing: Free core app; Play Store declares "Contains ads". Paid subscription plans: Not verified.
+   - India-Specific NBFC Loan Terms (Verified from English India Google Play listing):
+     * Loan Range: ₹10,000 to ₹5,00,000 (collateral-free via RBI-registered NBFC partners such as Western Capital Advisors Pvt Ltd and Cashtree Finance Pvt Ltd).
+     * Tenure: 3–24 months | Interest Rate: 15%–24% | Processing Fees: 0%–5% | Repayment: EDI (Easy Daily Instalment).
+     * Official Listing Example: ₹10,000 for 3 months at 24% p.a. = ₹600 interest + ₹100 (1% incl. GST) processing fee; ₹9,900 disbursed, ₹10,600 total repayment.
+   - Additional Monetization: Khatabook Coins for add-on reminders/IVR (reported by Uptodown summary; official pricing Not verified).
+   - Sources: https://play.google.com/store/apps/details?id=com.vaibhavkalpe.android.khatabook&hl=en_IN | https://play.google.com/store/apps/details?id=com.vaibhavkalpe.android.khatabook (Accessed 14 Dec 2026)
+
+5. OkCredit (Verified from official okcredit.in/pricing, accessed 14 Dec 2026)
+   - Billing Cycle: 30-day plans listed (no annual subscription discount listed on okcredit.in/pricing).
+   - Plans:
+     * Basic (Free): Contains ads; SIM-based SMS; user reviews report a 2 transactions/day cap (not verified on official pricing page).
+     * Unlimited Transactions: ₹30 per 30 days (₹1/day) — unlimited daily entries, still contains ads.
+     * Ads Free++: ₹75 per 30 days (₹2.5/day) — ad-free, unlocks Billing (Normal/GST), Manage Stocks, Multi-device, Desktop access.
+     * Premium: ₹99 per 30 days (₹3.3/day) — Ads Free++ benefits + unlimited OkCredit SMS.
+   - India Loan Terms (Play Store hl=en_IN, accessed 14 Dec 2026): Up to ₹1,00,000, 3–14 months, APR 18%–24%, 2% processing fee, EDI repayment.
+   - Sources: https://okcredit.in/pricing | https://play.google.com/store/apps/details?id=in.okcredit.merchant&hl=en_IN (Accessed 14 Dec 2026)
+
+================================================================================
+SECTION 3: EVIDENCE-BACKED REVIEW ANALYSIS (TIERED TRACEABILITY)
+================================================================================
+
+Strict Traceability Classification:
+- Tier 1 (Traceable Dated Reviews): Exact date + reviewer identifier + direct platform URL verified.
+- Tier 2 (Partially Verified / Not Independently Verified): Surfaced on official Play Store or review-site listing URL, but missing standalone per-review permalink, reviewer ID, or review date in retrieved output.
+- Tier 3 (Aggregated Third-Party Summaries): Platform-generated summaries only; NOT individual customer reviews.
+
+3A. Tier 1 — Traceable Dated Reviews (Date + Reviewer ID + Direct URL Verified)
+
+1. Vyapar — MouthShut (14 Mar 2026 | Reviewer ID: @mohammedali3838 | URL: https://www.mouthshut.com/software/vyapar-reviews-925983994):
+   Excerpt: "You cannot add a customer if they have the same name as someone else in your system, even if their phone number is completely different... If you try to delete the duplicate later, the system won't let you unless you go back and delete every single past transaction tied to it."
+
+2. OkCredit — MouthShut (22 Oct 2025 | Reviewer ID: desain62@desain62 | URL: https://www.mouthshut.com/review/ok-credit-review-trotlsttoop):
+   Excerpt: "The app sometimes glitches or shows connection errors, which can be frustrating during busy hours... Customer support is also slow."
+
+3. myBillBook — Historical Context Only — HostingCharges (17 Sep 2022 | Reviewers: Romaan Firdous, Janak Chad | URL: https://www.hostingcharges.in/reviews/my-billbook):
+   Excerpts: "Since this new update I'm not able to check my Daybook or Bill wise Profit or Sales summary... showing buy Diamond Plan" (Romaan Firdous); "If you create some invoice... the stock won't reduce" (Janak Chad).
+   *(Historical 2022 evidence only; 2026 build status of these issues is Unverified.)*
+
+3B. Tier 2 — Partially Verified & Not Independently Verified Reviews (Missing Standalone Permalink, Reviewer ID, or Date)
+
+1. Vyapar — Google Play (10 Dec 2026 | Reviewer name shown in thread: Ravi Charan | Status: Partially verified — listing URL only, no standalone review permalink | URL: https://play.google.com/store/apps/details?id=in.android.vyapar&hl=en_IN):
+   Excerpt: "1 Star – Very Disappointing Party-wise P&L is incorrect. It shows Gross Sales and Gross Profit instead of Net Sales and Net Profit, without deducting Sales Returns... remains unresolved for nearly 3 years."
+
+2. Vyapar — Google Play (13 Sep 2026 | Status: Partially verified — no reviewer ID or standalone permalink | URL: https://play.google.com/store/apps/details?id=in.android.vyapar&hl=en_IN):
+   Excerpt: "The application only offers A4 or A5 size options for printing invoices, but it's also better to have an A6 size paper."
+
+3. myBillBook — Google Play (26 Oct 2026 | Status: Partially verified — no reviewer ID or standalone permalink | URL: https://play.google.com/store/apps/details?id=com.valorem.flobooks&hl=en_IN):
+   Excerpt: "I am on the 'Enterprise' plan, yet it offers none of the features expected at that level... When I contact customer support, they are unable to provide clear answers."
+
+4. myBillBook — Google Play Pricing Complaint (Status: Not independently verified — date, reviewer ID, and standalone permalink not displayed in retrieved snippet | URL: https://play.google.com/store/apps/details?id=com.valorem.flobooks&hl=en_IN):
+   Excerpt: "I only generate 3–4 bills per month, so this pricing is unreasonable for my limited usage. Please bring back the affordable annual plan or introduce a budget-friendly option for small businesses and occasional users."
+
+5. myBillBook — Capterra (8 Dec 2026 | Status: Partially verified — no reviewer ID or standalone permalink | URL: https://www.capterra.com/p/202732/FloBooks/reviews/):
+   Excerpt: "They made repeated calculation errors that cost me thousands."
+
+6. Swipe — Google Play Positive Review (10 Dec 2026 | Status: Partially verified — no reviewer ID or standalone permalink | URL: https://play.google.com/store/apps/details?id=in.swipe.app&hl=en_IN):
+   Excerpt: "We have been using the Swipe Billing App since FY 2024–25... extremely user-friendly, easy to navigate, and convenient to handle day-to-day billing operations."
+   *(Individual negative Play Store reviews for Swipe: Not verified — none surfaced in retrieved Play snippet.)*
+
+7. Swipe — SoftwareSuggest Reviews (Status: Not independently verified — dates, reviewer IDs, and standalone permalinks not displayed in retrieved snippet | URL: https://www.softwaresuggest.com/swipe-billing/reviews):
+   Excerpt 1: "They are doing well but need some more features for a supermarket and a retail counter. The online store price is too high."
+   Excerpt 2: "Cant delete anything in bulk without company permission. Online store is expensive."
+
+8. Khatabook — Google Play (8 Dec 2026 | Status: Partially verified — no reviewer ID or standalone permalink | URL: https://play.google.com/store/apps/details?id=com.vaibhavkalpe.android.khatabook&hl=en_IN):
+   Excerpt: "Worst app and extremely disappointing experience! Initially, my father rejected the EDI loan fearing that even a one-day delay could affect his CIBIL score. However, Khatabook's representative assured us that 1–2 days' delay wouldn't cause any issues."
+
+9. OkCredit — Google Play (5 Dec 2026 & 1 Dec 2026 | Status: Partially verified — no reviewer IDs or standalone permalinks | URL: https://play.google.com/store/apps/details?id=in.okcredit.merchant&hl=en_IN):
+   - Excerpt (5 Dec 2026): "This app was very useful before, now too much add. They starting with zero fee, now they have plans. Asking 30 rs to use, but asking 75 for add free, also 2 adds before and after every entry. Annoying and disturbing. I am thinking to shift to other app."
+   - Excerpt (1 Dec 2026): "very very worst app. too many ads and after using it for a while now Ok credit is giving permission for only 2 transactions at a day. and after watching their ads, u will see message that daily transaction exceeded buy plan. I m uninstalling this app."
+
+3C. Tier 3 — Aggregated Third-Party Summaries (NOT Individual Verified Customer Reviews)
+- G2 AI Summary for Vyapar (65 reviews): Cites limited customization (10 mentions), missing integrations (7 mentions), and basic reports (3 mentions). Source: https://www.g2.com/products/vyapar/reviews?qs=pros-and-cons
+- AppTally Aggregated Play Store Analysis for Khatabook (1 Dec 2026): Reports dislike themes of promotional marketing calls, intrusive ads, SMS/location permission concerns, account deletion friction, and misleading loan offers. Source: https://www.apptally.net/analyze/com.vaibhavkalpe.android.khatabook
+- SoftwareSuggest Aggregated Summary for Swipe (28–29 reviews): Notes occasional lag, limited iOS availability, and mentions missing offline/bulk-delete/advanced retail features (offline claim not independently tested). Source: https://www.softwaresuggest.com/swipe-billing/reviews
+
+================================================================================
+SECTION 4: UPDATED MARKET GAPS & OPPORTUNITIES
+================================================================================
+
+4A. Verified Capability Gaps Where Competitors Lead DukaanPilot (PRD-Verified Fact vs. Competitor Official Listings)
+1. Camera Barcode Scanning: Verified in Vyapar, myBillBook, Swipe, MargBooks, ShopFolio, and Kirana Store Billing & Stock; not documented in DukaanPilot's December 2026 PRD.
+2. Bluetooth Thermal POS Printing: Verified in Swipe and ShopFolio; DukaanPilot PRD documents Android Print Manager only.
+3. 1-Tap WhatsApp/SMS Khata Payment Reminders: Verified in Khatabook, OkCredit, and Vyapar; DukaanPilot PRD documents PDF invoice/report sharing via FileProvider only.
+4. Extended GST Billing & Return Capabilities (Billing vs. Return Filing Strictly Separated):
+   - e-Invoice & e-Way Bill Support: Verified on Play Store listings for Vyapar, myBillBook, and Swipe; MargBooks/Khatabook/OkCredit: Not verified in retrieved Play snippets.
+   - HSN/SAC Support: Verified on Play Store listings for Swipe (HSN reports) and MargBooks (HSN/SAC invoices); Vyapar/myBillBook/Khatabook/OkCredit: Not verified in retrieved Play snippets.
+   - GST Return Preparation / Reconciliation Reports: Verified for myBillBook (GSTR-1/3B reconciliation & CA sharing), MargBooks (GSTR-1/4/9 reports for return preparation), and Vyapar (GSTR reports on website).
+   - Direct GST Return Filing Inside App: Explicitly claimed on Play Store listing ONLY for Swipe ("file GST returns directly"); Vyapar, myBillBook, MargBooks, Khatabook, and OkCredit: Not verified in retrieved listings.
+   - DukaanPilot (Dec 2026 PRD): Documents intra-state CGST/SGST calculation and shop GSTIN display only; IGST, HSN/SAC, e-Invoice, e-Way bill, GSTR report export, and GST return filing are not documented in PRD.
+5. Multi-Device Cloud Sync & Staff Roles: Verified in Vyapar, myBillBook, and Swipe; not documented in DukaanPilot PRD.
+
+4B. Potential Underserved Market Gaps (STRICTLY ANALYST INFERENCES / HYPOTHESES — NOT PROVEN DEMAND)
+- Hypothesis 1 (Loan-Free, Non-Subscription Local Counter Tool): Given partially verified Dec 2026 complaints about OkCredit's ad load/transaction cap, myBillBook's annual plan pricing friction for low-volume users, and Khatabook's loan/marketing complaints, there may be an underserved group of solo shopkeepers looking for a free local billing + Khata + stock app without loan pushes. (Demand volume is unverified.)
+- Hypothesis 2 (Mid-Depth Packaged Retail Workflow Without ERP Pricing): Pure Khata apps emphasize udhaar/UPI/loans, while GST suites (myBillBook Plus ₹3,490/yr, Vyapar Desktop ₹3,799/yr) target larger GST businesses. Packaged-goods retailers needing retail/bulk hierarchies, pre-order stock holds, and supplier PO receiving without annual subscriptions may represent a gap. (Needs validation.)
+- Hypothesis 3 (Non-Destructive Counter Rate Bargaining): Indian Kirana counters routinely negotiate item prices with regular customers; preserving catalog prices while overriding per-bill item rates may reduce counter friction. (Needs validation.)
+- Hypothesis 4 (Progressive Complexity via Modular Toggles): Solo shopkeepers may prefer starting with Billing + Khata and enabling Auto Restock / Customer Orders later, avoiding day-one ERP bloat. (Needs validation.)
+
+4C. Target Customer Segments (Analyst Inferences Grounded in PRD + Competitor Evidence)
+- Highest Fit Segments: (1) Solo / family-run Kirana & general stores (single Android phone, unstable connectivity, whole-number packaged SKUs, Cash/UPI/Udhaar mix, Hindi/English); (2) Packaged-goods mini-supermarts & semi-wholesale counters (RETAIL/BULK cartons-to-packs, phone/WhatsApp pre-orders, supplier payables/returns); (3) Non-GST or basic intra-state GST small retailers (cosmetics, stationery, packaged hardware).
+- Segments to Avoid Initially: Multi-branch/multi-staff stores (no cloud sync/staff roles in PRD), heavy B2B GST distributors needing e-Way bills/GSTR-1/HSN/IGST, loose-weight/fractional sellers (current Room v9 schema; whole-number packaged unit normalization was introduced in Migration v6->v7 per December 2026 PRD), and high-SKU supermarkets needing barcode + thermal POS checkout.
+
+================================================================================
+SECTION 5: DUKAANPILOT DIFFERENTIATION SUPPORTED BY AVAILABLE EVIDENCE
+================================================================================
+
+Baseline Verification Statement: All DukaanPilot technical capabilities below were directly cross-checked against the authoritative December 2026 PRD (DUKAANPILOT_PRD_AND_FEATURE_LIST.md, Room v9, 17 tables) available in this session. Screenshot observations and live founder-tested behaviours are explicitly separated.
+
+1. Offline-First Core Operations & Local Encryption (PRD-Verified):
+   - Core billing, inventory, Khata, supplier ledger, customer orders, auto-restock, PDF invoices/reports, and backups run offline with no mandatory cloud login.
+   - Local Room SQLite DB (v9, 17 tables) encrypted with SQLCipher (random 256-bit key wrapped via Android Keystore AES-256-GCM), PBKDF2 App Lock PIN with persisted cooldown, disabled Firebase Analytics/AdID/ad personalization, disabled OS Auto Backup, and optional AES-256-GCM + SHA-256 encrypted local ZIP backups (with appLockPin sanitization).
+   - Marketing Guardrail: INTERNET permission is used for AdMob and UMP consent; do not claim "100% offline for everything", "100% private", "hardware-backed encryption" (unverified across all devices), or "tamper-proof backups".
+
+2. Free Ad-Supported Model Without Documented Paywall or Loan Push (PRD-Verified + Unverified Limitation Disclosure):
+   - PRD documents free ad-supported access (AdMob Adaptive Banner + App Open Ad with 4-hour cache TTL and 10-minute cooldown); no subscription paywall or NBFC lending integration is documented in the December 2026 PRD.
+   - Unverified Limitation Disclosure: No daily transaction cap is documented in the PRD, but the absence of an undocumented runtime transaction limit is not independently code-verified and is treated as an unverified assumption until verified in live production usage.
+   - Execution Risk (Analyst Inference): OkCredit's Dec 2026 reviews demonstrate that intrusive ads during counter entry drive uninstalls; DukaanPilot must keep ad placement non-intrusive.
+
+3. Per-Item Custom Rate Override — customRate (PRD-Verified, Room v9):
+   - Inline pencil edit in POS cart overrides unit price for a single bill while preserving catalog unitPrice and displaying original vs. custom rate on Pakka PDF invoices.
+
+4. Dual-Tier Packaged Inventory + Integrated Pre-Order & Supply-Chain Loop (PRD-Verified):
+   - RETAIL vs. BULK tiers (pack/box/sack hierarchies), Customer Orders with stock hold (HOLD_ON_CONFIRM / HOLD_ON_PACKED), delivery/packing charges, Pin/Archive/Duplicate, 1-tap invoice conversion, rule-based Auto Restock -> Supplier POs -> Idempotent Goods Receiving (received/damaged/missing/bonus + 5% price-increase warnings) -> Supplier Returns -> Supplier Ledger.
+   - Marketing Guardrail: Describe Auto Restock strictly as rule-based/smart restock, never AI-powered.
+
+5. Modular Complexity Controls (PRD-Verified):
+   - Settings toggles to disable/enable Auto Restock and Customer Orders.
+
+6. Live Founder-Tested Accounting Behaviours (Founder-Tested in Live v1.1 — Separate from PRD):
+   - Cancelled invoice restored product stock and reversed customer Khata balance in founder's single-scenario live test.
+   - Customer Khata overpayment displayed Advance Credit (₹85 bill − ₹70 partial payment = ₹15 due; ₹20 Khata payment -> ₹5 Advance Credit) in founder's single-scenario live test.
+   - Screenshot Observation Note (Separate from Code): Live v1.1 has 5 bottom navigation tabs (founder-confirmed), whereas the 4 supplied promotional screenshots show an older 4-tab UI and must be recaptured before launch.
+
+================================================================================
+SECTION 6: COMPLETE SOURCE LIST WITH LINKS & ACCESS / RESEARCH DATES
+================================================================================
+
+(All sources accessed and verified on 14 December 2026.)
+
+1. Vyapar — Google Play Store Listing (Updated 9 Dec 2026; 4.9 star, 1Cr+ downloads, Data Safety, 10 Dec 2026 & 13 Sep 2026 reviews)
+   https://play.google.com/store/apps/details?id=in.android.vyapar&hl=en_IN | Accessed: 14 Dec 2026
+2. Vyapar — Official Barcode, User Roles & Product Pages
+   https://vyaparapp.in/free/barcode-billing-software | Accessed: 14 Dec 2026
+   https://vyaparapp.in/videos/user-roles-and-permissions (Published 11 Jul 2023) | Accessed: 14 Dec 2026
+   https://vyapar.com/ | Accessed: 14 Dec 2026
+3. Vyapar Pricing — IncBusiness (Published 13 Dec 2026; checked vyaparapp.in/pricing on 13 Dec 2026) & ScaleSaathi (Published 21 Oct 2026; checked 18 Nov 2026)
+   https://incbusiness.in/rate-card/vyapar | Accessed: 14 Dec 2026
+   https://scalesaathi.in/guides/vyapar-price-india/ | Accessed: 14 Dec 2026
+4. Vyapar Reviews — G2 (65 reviews) & MouthShut (14 Mar 2026)
+   https://www.g2.com/products/vyapar/reviews?qs=pros-and-cons | Accessed: 14 Dec 2026
+   https://www.mouthshut.com/software/vyapar-reviews-925983994 | Accessed: 14 Dec 2026
+5. myBillBook — Google Play Store Listing (Updated 1 Dec 2026; 4.4 star, 1Cr+ downloads, Data Safety, 26 Oct 2026 & pricing reviews)
+   https://play.google.com/store/apps/details?id=com.valorem.flobooks&hl=en_IN | Accessed: 14 Dec 2026
+6. myBillBook — Official Pricing & Android Product Pages
+   https://mybillbook.in/pricing-plans | Accessed: 14 Dec 2026
+   https://mybillbook.in/s/billing-app/ | Accessed: 14 Dec 2026
+   https://mybillbook.in/s/accounting-app-for-android/ | Accessed: 14 Dec 2026
+7. myBillBook Third-Party Pricing & Reviews — AI Dukan (13 Apr 2026), Capterra (8 Dec 2026), HostingCharges (17 Sep 2022 historical)
+   https://aidukan.in/mybillbook-price-india/ | Accessed: 14 Dec 2026
+   https://www.capterra.com/p/202732/FloBooks/reviews/ | Accessed: 14 Dec 2026
+   https://www.hostingcharges.in/reviews/my-billbook | Accessed: 14 Dec 2026
+8. Swipe — Google Play Store Listing (Updated 10 Dec 2026; 5.0 star, 15.9K reviews, 10L+ downloads, 10 Dec 2026 review)
+   https://play.google.com/store/apps/details?id=in.swipe.app&hl=en_IN | Accessed: 14 Dec 2026
+9. Swipe — Official Pricing Comparison, Offline Blog (3 Jul 2026), Retail Pricing Blog (21 Jul 2026) & SoftwareSuggest (2025–2026)
+   https://getswipe.in/pricing-comparison | Accessed: 14 Dec 2026
+   https://getswipe.in/blog/collections/best-mobile-billing-app-offline-field-sales-teams | Accessed: 14 Dec 2026
+   https://getswipe.in/blog/collections/affordable-gst-billing-software-small-retail-india | Accessed: 14 Dec 2026
+   https://www.softwaresuggest.com/swipe-billing | Accessed: 14 Dec 2026
+   https://www.softwaresuggest.com/swipe-billing/reviews | Accessed: 14 Dec 2026
+10. Khatabook — India Google Play Store Listing (Updated 2 Dec 2026; 4.4 star, 5.94L reviews, 10Cr+ downloads, India NBFC loan terms, 8 Dec 2026 review)
+    https://play.google.com/store/apps/details?id=com.vaibhavkalpe.android.khatabook&hl=en_IN | Accessed: 14 Dec 2026
+    https://play.google.com/store/apps/details?id=com.vaibhavkalpe.android.khatabook | Accessed: 14 Dec 2026
+11. Khatabook — Official Website & AppTally Aggregated Analysis (1 Dec 2026)
+    https://khatabook.com/ | Accessed: 14 Dec 2026
+    https://www.apptally.net/analyze/com.vaibhavkalpe.android.khatabook | Accessed: 14 Dec 2026
+12. OkCredit — Google Play Store Listings (Updated 11 Dec 2026; 4.4 star, 433K reviews, 10M+ downloads, 1 Dec & 5 Dec 2026 reviews), Official Site & Pricing, MouthShut (22 Oct 2025)
+    https://play.google.com/store/apps/details?id=in.okcredit.merchant&hl=en_IN | Accessed: 14 Dec 2026
+    https://play.google.com/store/apps/details?id=in.okcredit.merchant&hl=es_CR | Accessed: 14 Dec 2026
+    https://okcredit.in/ | Accessed: 14 Dec 2026
+    https://okcredit.in/pricing | Accessed: 14 Dec 2026
+    https://www.mouthshut.com/review/ok-credit-review-trotlsttoop | Accessed: 14 Dec 2026
+13. TallyPrime — Official Tally Solutions India Pricing & TCO Guide (Updated 3 Dec 2026)
+    https://tallysolutions.com/buy-tally/ | Accessed: 14 Dec 2026
+    https://tallysolutions.com/business-guides/tallyprime-total-cost-of-ownership-india/ | Accessed: 14 Dec 2026
+14. Emerging Offline Direct Apps & Indirect Competitors (Google Play Store Listings)
+    - ShopFolio / Bill Book: Billing & Budget (Updated 7 Aug 2026): https://play.google.com/store/apps/details?id=com.yaaa.budgettracker | Accessed: 14 Dec 2026
+    - Kirana Store Billing & Stock (Updated 5 Dec 2026): https://play.google.com/store/apps/details?id=com.app.kiaranastore&hl=en | Accessed: 14 Dec 2026
+    - MargBooks (Updated 11 Dec 2026; 3.0 star): https://play.google.com/store/apps/details?id=com.margbooks&hl=en_IN | Accessed: 14 Dec 2026
+
+================================================================================
+SECTION 7: REVISION & APPROVAL LOG (V3 -> V4)
+================================================================================
+
+1. TallyPrime Pricing Source Fixed: Replaced the mismatched IncBusiness Vyapar rate-card URL with direct official Tally Solutions India pricing URLs (tallysolutions.com/buy-tally/ and tallysolutions.com/business-guides/tallyprime-total-cost-of-ownership-india/, updated 3 Dec 2026), confirming Silver rental ₹750/mo + GST (₹8,100/yr + GST), Silver lifetime ₹22,500 + GST, and Gold pricing.
+2. Room Version Consistency Fixed: Corrected Section 4C from "Room v7 whole-number packaged model" to "current Room v9 schema; whole-number packaged unit normalization was introduced in Migration v6->v7 per December 2026 PRD" to stay fully consistent with the authoritative Room v9 baseline.
+3. Review Traceability Tiered: Split Section 3 into three explicit tiers — Tier 1 (Traceable Dated Reviews with reviewer ID & direct URL), Tier 2 (Partially Verified & Not Independently Verified reviews missing standalone permalink, reviewer ID, or date), and Tier 3 (Aggregated Third-Party Summaries). Removed any implication that all examples are fully traceable.
+4. GST Billing vs. Return Filing Separated: Audited and separated GST billing/invoicing, e-Invoice/e-Way Bill, HSN/SAC, GSTR report preparation/reconciliation, and direct GST return filing across both Section 1C Matrix and Section 4A. Only Swipe's retrieved Play listing explicitly claims direct GST return filing; unsupported GST filing/HSN claims on other competitors are now marked "Not verified".
+5. Zero Transaction Cap Inference Removed: Replaced the inferred "Zero Daily Transaction Cap" claim in Section 5 with an explicit Unverified Limitation Disclosure stating that while no daily transaction cap is documented in the PRD, absence of an undocumented runtime limit is not independently code-verified.
+
+================================================================================
+SECTION 8: FINAL SELF-AUDIT & UNRESOLVED LIMITATIONS
+================================================================================
+
+Honest Unresolved Limitations (Not Fabricated):
+1. Live Checkout Pricing Gaps: Exact live month-to-month checkout prices for myBillBook (Plus/Pro/Pro Max) and Swipe's interactive pricing toggle (getswipe.in/pricing) could not be directly inspected; both remain "Not verified".
+2. Missing Review Counts & Niche App Scale: Exact Google Play review counts for Vyapar and myBillBook, download count for MargBooks, and ratings/downloads for ShopFolio and Kirana Store Billing & Stock were not returned in retrieved Play Store snippets and remain "Not verified".
+3. Hands-On Offline, Login & Runtime Cap Testing Not Performed: Actual airplane-mode testing and first-launch guest-mode checks for competitors were not performed on physical devices (remaining "Not verified"); similarly, absence of an undocumented runtime transaction cap in DukaanPilot is not independently code-verified.
+4. Google Play Individual Review Permalinks: Standard Google Play search snippets do not expose standalone per-review URLs or all reviewer IDs; all such reviews are explicitly classified under Tier 2 (Partially verified / Not independently verified).
+5. Unverified Market Demand: All Section 4B market gaps and Section 4C target segments remain Analyst Inferences / Hypotheses pending Step 3 keyword validation and real shopkeeper feedback.
+
+================================================================================
+PROJECT STATUS:
+STEP 1 — APPROVED & LOCKED (9.3/10)
+STEP 2 (V4) — FINAL AUDIT-CORRECTED REVISION COMPLETE. PENDING INDEPENDENT APPROVAL BEFORE STEP 3.
+================================================================================
