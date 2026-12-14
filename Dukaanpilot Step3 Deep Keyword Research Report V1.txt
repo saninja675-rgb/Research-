@@ -1,0 +1,566 @@
+DUKAANPILOT ORGANIC GROWTH OS
+STEP 3 (V1): DEEP KEYWORD RESEARCH REPORT — INDIA (GOOGLE PLAY STORE)
+
+Research Date: 14 December 2026
+Version: V1
+Status: Pending independent audit and approval
+Target Market: India — Google Play Store (English, Hindi & Hinglish)
+Budget Constraint: ₹0 (Free public research sources only)
+Authoritative Reference Documents:
+- Approved Step 1: DukaanPilot Product Intelligence Report (Approved & Locked, 14 Dec 2026 — untouched)
+- Approved Step 2: Dukaanpilot Step2 Deep Competitor Research Report V5.2 (14 Dec 2026 — untouched)
+- Supplied PRD: "DUKAANPILOT_PRD_AND_FEATURE_LIST (1).md" (App v1.1, versionCode = 2, Android minSdk = 24 / targetSdk = 36 / compileSdk = 36.1, Room SQLite v9, 17 tables, 19 screens / 5 bottom tabs, December 2026 — inspected in working session; source code & APK not verified by external independent audit)
+- Founder's Limited Single-Scenario Live Tests [FT]: 5 bottom tabs; Cancelled invoice stock/Khata reversal (single test); Advance Credit ₹85 − ₹70 = ₹15 due, ₹20 payment -> ₹5 Advance Credit (single test) — not independent external testing.
+
+================================================================================
+SECTION 1: EXECUTIVE SUMMARY
+================================================================================
+
+This report presents ₹0-budget, evidence-based Google Play Store keyword research for DukaanPilot (com.n8nsev.dukaanpilot), an offline-first Android shop management app for Indian Kirana stores, general stores, and packaged-goods small retailers.
+
+Key Evidence-Backed Findings:
+1. Dominant Competitors Cluster Around Compliance & Fintech Head Terms (Observed Listing Text): India's top 5 direct competitors heavily anchor their Play Store titles and short descriptions around "GST Billing", "e-Invoice", "e-Way Bill", "Accounting" (Vyapar [S1], myBillBook [S2], Swipe [S3]) or "Khata", "Ledger", "UPI", and "Loans" (Khatabook [S4], OkCredit [S6]). Competing head-on on generic "GST billing app" or "khata book" terms faces extreme incumbent dominance (10L+ to 10Cr+ verified downloads on India listings [S1][S2][S3][S4]).
+2. Emerging Offline & Kirana-Specific Listings Confirm Active Niche Positioning (Observed Listing Text): Newer Indian Play Store listings explicitly combine "Kirana", "Offline", "Billing", "Stock", "Udhaar/Khata", and "Shop Management" (e.g., Kirana Store Billing & Stock [S9], Bill Book: Billing & Budget / ShopFolio [S7][S8], DukaanPro Shop Manager [S14], Smart Kirana Store [S15], Dukaan Sathi [S10], Baniya Buddy [S11]).
+3. Realistic Differentiation Keyword Space for DukaanPilot (Analyst Inference Grounded in Supplied PRD): Based strictly on supplied PRD capabilities [PRD] — offline-first core operations with zero mandatory login, POS billing with per-item customRate override and CGST/SGST Pakka PDF invoices, whole-number RETAIL/BULK packaged inventory, Customer Khata, Supplier Ledger, Customer Orders with stock hold, and rule-based Auto Restock + Supplier POs — DukaanPilot's strongest realistic keyword fit lies in mid-tail and long-tail Kirana, offline billing + stock + khata, packaged shop management, and supplier/restock workflow terms rather than GST-compliance or loan-centric head terms.
+4. Strict Guardrail on Unsupported Terms: DukaanPilot MUST NOT target keywords promising camera barcode scanning, Bluetooth thermal printing, 1-tap WhatsApp payment reminders, e-Way bills, e-Invoices, GSTR filing, IGST/HSN, cloud multi-device sync, staff roles, AI/voice billing, or loose-weight (kg/gram) grocery billing, as none of these are documented in the supplied December 2026 PRD [PRD].
+5. Measurement Constraint: Monthly search volumes, numerical keyword difficulty scores, Play Store search autocomplete rankings, and live Google Trends/Keyword Planner volumes could not be programmatically extracted in this ₹0 session and are explicitly marked "Not verified."
+
+================================================================================
+SECTION 2: RESEARCH METHODOLOGY AND LIMITATIONS
+================================================================================
+
+2A. Methodology (₹0 Free Public Evidence Approach)
+1. Live Google Play Store Listing Audit (14 Dec 2026): Inspected public Google Play Store India listings (hl=en_IN, plus hl=hi and default en listings where applicable) for all 5 direct competitors (Vyapar, myBillBook, Swipe, Khatabook, OkCredit), 2 emerging offline alternatives (ShopFolio, Kirana Store Billing & Stock), and 10 adjacent Indian Kirana/Khata/Stock listings to verify actual real-world keyword usage in titles, short descriptions, and long descriptions.
+2. Evidence Classification Standard (Strictly Enforced):
+   - [Observed Listing Text]: Exact phrase verified verbatim in a live public Google Play Store listing or official website accessed on 14 Dec 2026.
+   - [Measured Data]: Verified numerical metric directly observed on a public listing (e.g., Play rating/downloads where visible). Note: Search volume & keyword difficulty are NOT measured here and are labeled "Not verified."
+   - [Analyst Inference / Research Hypothesis]: Strategic interpretation, ranking difficulty indicator, opportunity assessment, or untested Hinglish/Hindi spelling variation not yet verified in live India Play listings.
+   - [PRD] vs. [FT]: Product capabilities attributed strictly to supplied PRD "DUKAANPILOT_PRD_AND_FEATURE_LIST (1).md" [PRD] vs. founder's limited single-scenario live tests [FT].
+
+2B. Core Limitations
+- Google Play Search Autocomplete (live mobile keyboard suggestions): Not directly accessible from automated search environment — marked "Not verified" (requires manual 5-minute phone check by founder in India).
+- Google Trends & Google Ads Keyword Planner: Live interactive query dashboards require authenticated browser sessions and were not extracted — all search volume figures are marked "Not verified."
+- Khatabook Play Store Short Description: Not surfaced in retrieved Play snippet [S4] — marked "Not verified."
+- No external independent audit of DukaanPilot's APK or source code has been performed; feature-to-keyword mapping relies strictly on the supplied December 2026 PRD [PRD] and limited single-scenario founder tests [FT].
+
+================================================================================
+SECTION 3: PRIMARY KEYWORD RESEARCH
+================================================================================
+
+Investigation of high-intent primary head terms for DukaanPilot (Search Volume & Numerical Keyword Difficulty: Not verified for all terms).
+
+1. "kirana billing app"
+   - Evidence Type: Observed Listing Text (used verbatim in Dukaan Sathi [S10], Baniya Buddy [S11], Kirana Billing App: Retail POS [S21]).
+   - Relevance to DukaanPilot [PRD]: High — directly matches core target audience (Kirana stores) and POS billing + Pakka PDF invoice workflow.
+   - Qualitative Competition Indicator (Analyst Inference): Moderate-to-High (growing cluster of specialized Kirana apps, but far less saturated by 1Cr+ incumbents' titles than "GST billing app").
+   - Verdict: Strong Primary Candidate.
+
+2. "shop management app"
+   - Evidence Type: Observed Listing Text (used verbatim in DukaanPro Shop Manager [S14], Smart Kirana Store [S15]; "Shop Management" workspace in ShopFolio [S7]).
+   - Relevance to DukaanPilot [PRD]: High — reflects DukaanPilot's combined Billing + Inventory + Khata + Supplier Ledger + Customer Orders + Auto Restock scope.
+   - Qualitative Competition Indicator (Analyst Inference): Moderate — major incumbents lead with "GST Billing" or "Khata", leaving "shop management app" less dominated in titles.
+   - Verdict: Strong Primary Candidate.
+
+3. "billing app for small business"
+   - Evidence Type: Observed Listing Text (used verbatim in Zobaze POS [S22] and "Billing App for Small Business India" in Billty [S23]; closely paralleled by myBillBook [S2] and Swipe [S3]).
+   - Relevance to DukaanPilot [PRD]: Medium-High — fits small retail shops, though attracts broader non-retail B2B/freelancer traffic.
+   - Qualitative Competition Indicator (Analyst Inference): Very High — heavily targeted by Vyapar, myBillBook, Swipe, and global POS apps.
+   - Verdict: Secondary/Supporting Primary Candidate (broad head term; hard to rank immediately).
+
+4. "inventory management app"
+   - Evidence Type: Observed Listing Text (used verbatim in TradeOn [S13], Billty [S23]; "Inventory Management" in myBillBook [S2], Swipe [S3], Vyapar [S1]).
+   - Relevance to DukaanPilot [PRD]: Medium-High — matches DukaanPilot's RETAIL/BULK stock management, low-stock alerts, and stock ledger, though lacks barcode/multi-godown features expected by warehouse users.
+   - Qualitative Competition Indicator (Analyst Inference): Very High — dominated by enterprise/warehouse apps (Zoho Inventory, myBillBook, Vyapar).
+   - Verdict: Use with retail/kirana/offline qualifiers rather than standalone head-term reliance.
+
+5. "khata book"
+   - Evidence Type: Observed Listing Text (brand-adjacent category term; Khatabook title "Khatabook Credit Account Book" [S4], "Khata Book" in Dukaan AI [S24]).
+   - Relevance to DukaanPilot [PRD]: Medium — DukaanPilot includes Customer Khata [PRD] (with Advance Credit & cancellation reversal in founder's single-scenario tests [FT]), but lacks 1-tap WhatsApp payment reminders and UPI QR collection.
+   - Qualitative Competition Indicator (Analyst Inference): Extreme + Trademark Risk — directly collides with Khatabook's brand (10Cr+ downloads [S4]) and risks Play Store metadata trademark rejection if used verbatim as "Khatabook".
+   - Verdict: DO NOT target exact brand string "khatabook"; target generic non-branded alternatives ("udhaar khata", "customer khata", "bahi khata app").
+
+6. "offline billing app"
+   - Evidence Type: Observed Listing Text (used verbatim in Baniya Buddy [S11], MOPX [S25], Kirana Calculator [S26], Kirana Store Billing & Stock short description "Offline billing" [S9]).
+   - Relevance to DukaanPilot [PRD]: Very High — directly aligns with DukaanPilot's offline-first core architecture and zero mandatory cloud login [PRD] (with guardrail: never claim "100% offline for everything" due to AdMob/UMP INTERNET permission).
+   - Qualitative Competition Indicator (Analyst Inference): Low-to-Moderate — top cloud-first GST apps (myBillBook, Swipe) do not lead titles with "offline".
+   - Verdict: High-Priority Primary Differentiator Candidate.
+
+7. "bill book app"
+   - Evidence Type: Observed Listing Text ("Bill Book" in Vyapar short description [S1], myBillBook description [S2], ShopFolio title "Bill Book: Billing & Budget" [S7], Dukaan Sathi [S10]).
+   - Relevance to DukaanPilot [PRD]: High — directly matches digital Pakka PDF invoicing and sales register [PRD].
+   - Qualitative Competition Indicator (Analyst Inference): High — widely used across Indian billing apps, but non-trademarked and natural for Indian retailers.
+   - Verdict: Strong Primary Candidate.
+
+================================================================================
+SECTION 4: SECONDARY KEYWORD RESEARCH (STRICTLY PRD-SUPPORTED CLUSTERS)
+================================================================================
+
+Every keyword cluster below is cross-checked against supplied PRD "DUKAANPILOT_PRD_AND_FEATURE_LIST (1).md" [PRD]. Search Volume & Difficulty: Not verified.
+
+Cluster A: Billing & Invoice (PRD: POS cart, customRate override, CGST/SGST + GSTIN, Pakka PDF via Android Print Manager/FileProvider)
+- "retail billing app" [Observed: Kirana Billing App [S21], Swipe [S3]]
+- "pakka bill app" / "pakka bill maker" [Observed: "pakka bill" in OkCredit [S6]; exact "pakka bill app" is Research Hypothesis]
+- "simple gst billing app" [Observed: "GST billing app" across Vyapar [S1], myBillBook [S2], Swipe [S3]; keep strictly scoped to basic CGST/SGST billing, never GST filing]
+- "pdf invoice maker for shop" [Observed: "PDF Invoice & Receipt Generator" in Baniya Buddy [S11]; full phrase is Research Hypothesis]
+- "pos billing app" [Observed: Dukan Khata title [S27], Swipe [S3], BillBox [S28]]
+
+Cluster B: Stock & Inventory (PRD: Whole-number packaged RETAIL/BULK tiers, MRP, pack/box/sack hierarchy, stock ledger, low-stock alerts)
+- "stock management app" [Observed: TradeOn [S13], OkCredit [S6], Swipe [S3]]
+- "shop stock register" / "stock register app" [Observed: Stock Register [S18]]
+- "low stock alert app" [Observed: "low-stock alerts" in myBillBook [S2], Swipe [S3], Kirana Store Billing & Stock [S9]; exact phrase is Research Hypothesis]
+- "retail and wholesale stock app" [Research Hypothesis — directly maps to DukaanPilot's RETAIL/BULK pack/box hierarchy [PRD]]
+
+Cluster C: Customer Khata & Udhaar (PRD: Customer Khata, partial/credit/cash/UPI/card recording; FT: Advance Credit & cancellation reversal single tests)
+- "udhaar khata app" / "udhar khata app" [Observed: Dukaan Sathi [S10], Udhar Bahi Khata [S16], Kirana Store Billing & Stock [S9]]
+- "bahi khata app" [Observed: Khatabook [S4], Udhar Bahi Khata [S16], Dukaan Sathi [S10]]
+- "customer credit ledger" / "customer khata app" [Observed: "Customer Ledger" in Smart Kirana Store [S15], Udhar Khata [S17]]
+- "digital khata app" [Observed: FastKhata [S19], Udhar Bahi Khata [S16]]
+
+Cluster D: Supplier Ledger & Payments (PRD: Supplier Ledger payables, supplier payment tracking, Supplier Returns)
+- "supplier ledger app" / "supplier khata" [Observed: "supplier ledger" in Dukaan AI [S24]; "सप्लायर खाता" in Udhar Khata [S17]; "suppliers" ledger in OkCredit [S6]]
+- "vendor payment tracker" [Observed: "manage vendors... and payments" in myBillBook [S2]; exact phrase is Research Hypothesis]
+
+Cluster E: Retail & Kirana Management (PRD: Kirana, general stores, packaged goods, cosmetics, stationery, hardware, semi-wholesale)
+- "kirana store management app" [Observed: Smart Kirana Store [S15], Kirana Store Billing & Stock [S9]]
+- "general store billing app" [Observed: "General Stores/ Kirana" in Vyapar [S1], MOPX [S25]]
+- "dukaan billing app" [Observed: Baniya Buddy [S11]]
+
+Cluster F: Purchase & Restocking (PRD: Rule-based Auto Restock engine, Supplier POs, idempotent goods receiving, 5% price-increase warning, Supplier Returns)
+- "purchase order app for shop" [Observed: "Purchase orders" in Smart Kirana Store [S15], Swipe [S3], Stock Register [S18]]
+- "smart restock app" / "shop reorder app" [Research Hypothesis — strictly rule-based/smart restock per PRD guardrail, never "AI restock"]
+- "customer order management app" [Observed: "Customer Orders" / "accept customer orders" in Swipe [S3], ShopFolio [S7]; maps to DukaanPilot Customer Orders with stock hold [PRD]]
+
+Cluster G: Offline Shop Management (PRD: Offline-first core ops, SQLCipher local encryption, PBKDF2 PIN lock, AES-256-GCM local ZIP backup, zero mandatory login)
+- "offline shop management app" [Observed components: "shop management app" + "works offline" in DukaanPro [S14] & Smart Kirana Store [S15]]
+- "offline billing and stock app" [Observed: "Offline billing, stock and uddhar" in Kirana Store Billing & Stock [S9]]
+- "no login billing app" [Observed: "without any account" in Dukaan Sathi [S10], "no login required" in BillBox [S28]; exact phrase is Research Hypothesis]
+
+================================================================================
+SECTION 5: LONG-TAIL KEYWORD RESEARCH
+================================================================================
+
+Natural, high-intent phrases Indian shopkeepers realistically type when looking for a specific counter workflow (zero artificial filler phrases; Search Volume: Not verified):
+
+1. "offline kirana store billing and stock app" — [Observed components: S9, S15] — Matches DukaanPilot's exact core triad without promising unsupported cloud sync.
+2. "kirana billing and udhaar khata app" — [Observed components: S9, S10, S21] — Captures shopkeepers wanting one app instead of separate billing + Khata apps.
+3. "offline billing app without login" — [Observed concept: S10, S28; exact phrase: Research Hypothesis] — Targets privacy-conscious or OTP-fatigued shopkeepers.
+4. "free shop billing and inventory app india" — [Observed components: S1, S2, S23] — Matches DukaanPilot's free ad-supported model (no paywall documented in PRD [PRD]).
+5. "kirana store stock and supplier khata app" — [Research Hypothesis grounded in PRD] — Targets semi-wholesale / packaged kirana owners managing both customer udhaar and supplier payables.
+6. "offline bill book and khata app for shop" — [Observed components: S7, S10, S11] — Natural phrasing blending traditional "bill book" + "khata" + "offline".
+7. "retail and bulk stock management app" — [Research Hypothesis grounded in PRD] — Directly reflects DukaanPilot's RETAIL/BULK whole-number pack/box/sack inventory [PRD].
+8. "shop pre order and billing app" — [Research Hypothesis grounded in PRD] — Maps to Customer Orders (stock hold + 1-tap invoice conversion) [PRD].
+9. "offline dukaan billing and hisab app" — [Observed Hinglish components: S10, S11, S13] — Natural Hinglish long-tail for Tier-2/Tier-3 town shopkeepers.
+10. "small shop purchase order and stock app" — [Observed components: S15, S18] — Targets shopkeepers wanting structured supplier POs + goods receiving [PRD].
+
+================================================================================
+SECTION 6: HINDI AND HINGLISH KEYWORD RESEARCH
+================================================================================
+
+Strict Separation of Observed Play Store Listing Phrases vs. Research Hypotheses (Accessed 14 Dec 2026; Search Volume: Not verified):
+
+| Phrase | Script / Language | Classification | Observed Evidence / Source | DukaanPilot Feature Fit [PRD] |
+| --- | --- | --- | --- | --- |
+| kirana store billing | Hinglish/English | Observed Listing Text | Exact title of "Kirana Store Billing & Stock" [S9] | High — core POS billing + inventory |
+| udhaar hisab app | Hinglish | Observed Listing Text | Exact short description of "Clear Hisab" [S12] | High — Customer Khata & payment tracking |
+| udhar khata / udhaar khata | Hinglish | Observed Listing Text | Titles & descriptions of Udhar Bahi Khata [S16], Dukaan Sathi [S10], Kirana Store Billing & Stock [S9] | High — core Customer Khata module |
+| bahi khata app | Hinglish | Observed Listing Text | Khatabook ("bahi khata app") [S4], Udhar Bahi Khata [S16], Dukaan Sathi [S10] | High — digital replacement for paper Bahi Khata |
+| bill banane wala app | Hinglish | Observed Listing Text | Dukaan Sathi [S10], Baniya Buddy [S11], TradeOn [S13] | Very High — simple counter billing & Pakka PDF |
+| dukaan management app | Hinglish | Observed Listing Text | Exact phrase in TradeOn Play listing [S13] | High — all-in-one shop management |
+| dukan management app | Hinglish (alt spelling) | Research Hypothesis | Spelling variant of observed "dukaan management app" [S13]; exact single-a string not directly observed | High — natural Indian phonetic spelling |
+| dukaan ka hisaab / hisab kitab app | Hinglish | Observed Listing Text | "dukaan ka hisaab" in Dukaan Sathi [S10]; "hisab kitab app" in Udhar Bahi Khata [S16] & TradeOn [S13] | High — daily sales, Khata & reports |
+| dukaan ka khata | Hinglish | Observed (Non-IN Locale) / Hypothesis for India | Observed in FastKhata Play snippet (hl=es_US mixed locale [S19]); India-specific usage Not verified | High — natural Hindi-English shopkeeper phrase |
+| stock ka hisab | Hinglish | Regional Variant / Research Hypothesis | Regional PK listing DigiKhata uses "Stock ka Hisab Kitab" [S20]; exact India Play listing usage Not verified | High — stock ledger & low-stock alerts |
+| किराना स्टोर बिलिंग ऐप | Hindi (Devanagari) | Observed Components / Hypothesis | ShopFolio Hindi listing (hl=hi) uses "किराना स्टोर", "बिलिंग ऐप", "बिल बुक", "स्टॉक", "ऑफ़लाइन" [S8] | High — DukaanPilot supports native Hindi UI (values-hi) [PRD] |
+| उधार खाता ऐप / बही खाता | Hindi (Devanagari) | Observed Listing Text | Exact Devanagari terms in Udhar Khata listing [S17] | High — Customer Khata + Hindi UI [PRD] |
+| सप्लायर खाता | Hindi (Devanagari) | Observed Listing Text | Exact Devanagari term in Udhar Khata listing [S17] | High — Supplier Ledger module [PRD] |
+
+Analyst Note on Hindi/Hinglish Strategy:
+- Indian shopkeepers frequently type Romanized Hindi (Hinglish) with inconsistent double-vowels ("dukan" vs. "dukaan", "udhar" vs. "udhaar", "hisab" vs. "hisaab"). Both spelling variants should be tracked during later metadata planning, while keeping Devanagari Hindi terms for a dedicated Hindi (hi-IN) Play Store localization in later steps.
+
+================================================================================
+SECTION 7: COMPETITOR KEYWORD ANALYSIS
+================================================================================
+
+Strictly separates [Observed Listing Keywords] (verified 14 Dec 2026) from [Inferred Keyword Opportunities & Hard-to-Compete Terms].
+
+7A. Direct Competitors
+
+1. Vyapar (in.android.vyapar) [S1]
+   - Observed Play Title: "Vyapar Invoice GST Billing App"
+   - Observed Short Description: "GST Invoicing App, Bill Book, E Invoice, E Way Bill, GST Billing & Inventory"
+   - Observed Long Description Themes: billing app, online invoice generator, billing software for mobile, payment reminders, distributors/wholesalers, retail shop, general stores/Kirana, electronic/hardware stores.
+   - Observed Positioning: Full-featured GST compliance + mobile/desktop accounting software for SMBs and distributors.
+   - Difficult to Compete Head-On (Analyst Inference): "GST billing app", "e invoice", "e way bill", "invoice app".
+   - Inferred Opportunity for DukaanPilot: "offline kirana billing app", "no login shop app", "packaged stock & auto restock" (Vyapar emphasizes GST compliance & desktop sync, not lightweight offline packaged Kirana workflows).
+
+2. myBillBook (com.valorem.flobooks) [S2]
+   - Observed Play Title: "myBillBook Invoice Billing App"
+   - Observed Short Description: "Easy GST Billing App - Create Invoices, Manage Stock, e-Invoices & e-Way Bills"
+   - Observed Long Description Themes: #1 GST Billing App for SMBs, GST & Non-GST billing, customizable invoice & bill book, multi-godown inventory, batch & serial tracking, barcode generation, GSTR-1 & GSTR-3B reconciliation, staff roles, vendors, payroll, WhatsApp/SMS marketing, cloud servers.
+   - Observed Positioning: Cloud-first SMB GST billing, multi-branch inventory, and CA-ready accounting suite.
+   - Difficult to Compete Head-On (Analyst Inference): "GST billing app", "e-invoicing", "multi-godown inventory", "business accounting software".
+   - Inferred Opportunity for DukaanPilot: "offline shop management app", "free kirana billing app" (myBillBook's cloud-first, paid annual subscription positioning leaves offline-first zero-subscription solo Kirana terms open).
+
+3. Swipe (in.swipe.app) [S3]
+   - Observed Play Title: "Invoicing Billing GST - Swipe"
+   - Observed Short Description: "GST Billing | Invoicing | Inventory | Accounting | E-Invoice & E-Way Bills"
+   - Observed Long Description Themes: 10-second invoices, unlimited GST/non-GST invoices, quotations, purchase orders, Swipe AI smart billing assistant, unlimited e-way bills & e-invoices, batch/expiry, barcodes, party ledger, 40+ reports, HSN/TDS/TCS, online store, POS billing, staff roles, Tally/Shopify integration.
+   - Observed Positioning: Modern, AI-assisted, cloud-synced GST invoicing & e-commerce billing suite.
+   - Difficult to Compete Head-On (Analyst Inference): "invoicing billing GST", "AI billing app", "unlimited e-way bills".
+   - Inferred Opportunity for DukaanPilot: "offline kirana billing & khata", "udhaar khata + stock", "local encrypted shop app" (Swipe does not lead with Hinglish Khata/udhaar or offline-first local storage).
+
+4. Khatabook (com.vaibhavkalpe.android.khatabook) [S4][S5]
+   - Observed Play Title: "Khatabook Credit Account Book"
+   - Observed Short Description: Not verified in retrieved hl=en_IN snippet.
+   - Observed Long Description / Site Themes: "Best Accounting App for Khata, hisab-kitab & Instant Loans", "bahi khata app" [S4]; official site adds GST/non-GST bills, stock, offline & online mode [S5].
+   - Observed Positioning: Mass-market digital Bahi Khata + UPI collection + NBFC business loans (Finance category).
+   - Difficult to Compete Head-On (Analyst Inference): "khata book" (brand/trademark), "credit account book", "business loan app".
+   - Inferred Opportunity for DukaanPilot: "kirana billing and khata app", "shop stock and supplier ledger" (Khatabook leads with Finance/Khata/Loans rather than retail POS + packaged inventory + supplier POs).
+
+5. OkCredit (in.okcredit.merchant) [S6]
+   - Observed Play Title: "OkCredit: Ledger, UPI, Billing"
+   - Observed Short Description: "Ledger (Khata), Collection, UPI, Billing, Stock, Loans"
+   - Observed Long Description Themes: Ledger (Khata), customers and suppliers, BHIM UPI QR payments, kacha bill, pakka bill, GST/non-GST bill, WhatsApp/SMS collections, stock/inventory, low stock alerts, EDI business loans, offline usage.
+   - Observed Positioning: Simple merchant Khata + UPI collection + micro-subscription billing/stock + loans (Finance category).
+   - Difficult to Compete Head-On (Analyst Inference): "ledger UPI", "collection app", "khata loan".
+   - Inferred Opportunity for DukaanPilot: "offline kirana billing & stock", "pakka bill + packaged inventory + auto restock" (OkCredit gates billing & stock behind its ₹75/30-day tier and leads with UPI/loans).
+
+7B. Emerging Offline Alternatives
+
+6. ShopFolio / Bill Book: Billing & Budget (com.yaaa.budgettracker) [S7][S8]
+   - Observed Play Title: "Bill Book: Billing & Budget"
+   - Observed Short Description: "Billing app & bill book with GST invoices, inventory and budget tracking"
+   - Observed Themes: 100% offline, two workspaces (Shop Management + Budget Tracking), kirana stores, GST A4 PDF, camera barcode, Bluetooth thermal printer, JSON backup, PIN lock, 7 languages (including Hindi).
+   - Inferred Takeaway: Validates "bill book" + "offline" + "Hindi localization" keyword cluster, while splitting focus with personal budget tracking (unlike DukaanPilot's pure retail + Khata + supplier PO focus).
+
+7. Kirana Store Billing & Stock (com.app.kiaranastore) [S9]
+   - Observed Play Title: "Kirana Store Billing & Stock"
+   - Observed Short Description: "Offline billing, stock and uddhar for Kirana shops. Share bills on WhatsApp."
+   - Observed Themes: Kirana shops, small retailers, offline billing, inventory, low-stock alerts, udhaar khata, sales reports, estimated profit, No data collected.
+   - Inferred Takeaway: Closest direct keyword template to DukaanPilot's target niche; confirms exact high-relevance terms ("kirana store billing", "offline billing", "stock", "udhaar khata"), while DukaanPilot adds documented RETAIL/BULK tiers, Customer Orders with stock hold, Supplier Ledger/POs, and rule-based Auto Restock [PRD].
+
+================================================================================
+SECTION 8: SEARCH INTENT CLASSIFICATION
+================================================================================
+
+1. Transactional / App-Seeking Intent (User wants to install an app right now to run their shop)
+   - Examples: "kirana billing app", "shop management app", "offline billing app", "bill book app", "udhaar khata app", "bill banane wala app", "dukaan management app".
+   - Audience Relevance: Highest conversion potential for ₹0 organic Play Store discovery; user is actively searching for a downloadable tool.
+
+2. Feature-Specific Intent (User wants a specific operational workflow inside an app)
+   - Examples: "stock management app", "supplier ledger app", "purchase order app for shop", "customer order management app", "offline billing app without login", "pakka bill app".
+   - Audience Relevance: High relevance for semi-wholesale and packaged-goods retailers who outgrew simple calculators or pure Khata apps and need specific stock/PO/order capabilities documented in DukaanPilot's PRD [PRD].
+
+3. Problem-Solving Intent (User is solving a daily counter pain point: tracking udhaar, avoiding stockouts, working without internet)
+   - Examples: "udhaar hisab app", "dukaan ka hisaab", "bahi khata app", "offline billing and stock app", "stock ka hisab" (hypothesis), "low stock alert app".
+   - Audience Relevance: Strong match for first-time digital adopters moving off paper Bahi Khata and physical calculators in Tier-2/Tier-3 Indian towns.
+
+4. Informational Intent (User is researching concepts, formats, or compliance rules rather than installing a counter app)
+   - Examples: "how to make GST bill", "what is CGST SGST", "kirana shop profit margin formula".
+   - Audience Relevance: Low priority for Play Store listing metadata (better suited for Step 7 YouTube Shorts / educational content than Play Store ASO).
+
+5. Brand-Specific Intent (User is searching for a specific incumbent brand by name)
+   - Examples: "vyapar app", "khatabook", "mybillbook", "okcredit", "swipe billing", "tally mobile".
+   - Audience Relevance: Do NOT include competitor brand names in Play Store metadata (violates Google Play Policy on Impersonation / Metadata spam and yields low conversion for an unknown challenger).
+
+================================================================================
+SECTION 9: KEYWORD OPPORTUNITY MATRIX
+================================================================================
+
+Note: Monthly Search Volume and Numerical Keyword Difficulty are NOT VERIFIED (₹0 research constraint). All difficulty and opportunity ratings are qualitative Analyst Inferences based on observed Google Play listing density and DukaanPilot PRD fit.
+
+| Keyword | Search Volume | Product Relevance | Search Intent | Observed Competitor Presence | Qualitative Ranking Difficulty Indicator | Commercial / Organic Value | DukaanPilot Feature Fit [PRD/FT] |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| kirana billing app | Not verified | Very High | Transactional | Medium (niche Kirana apps; secondary in Vyapar/Swipe) | Moderate | High | Strong [PRD]: POS cart, customRate, Pakka PDF |
+| kirana store billing | Not verified | Very High | Transactional | Medium (exact title on 1 emerging app [S9]) | Low-Moderate | High | Strong [PRD]: Built specifically for Kirana counters |
+| offline billing app | Not verified | Very High | Transactional / Feature | Medium (Baniya Buddy, MOPX, Kirana Store [S9][S11][S25]) | Moderate | High | Strong [PRD]: Offline-first core (note AdMob INTERNET) |
+| shop management app | Not verified | Very High | Transactional | Medium (DukaanPro, Smart Kirana [S14][S15]) | Moderate | High | Strong [PRD]: Full 19-screen shop workflow |
+| bill book app | Not verified | High | Transactional | High (Vyapar, myBillBook, ShopFolio [S1][S2][S7]) | High | High | Strong [PRD]: Digital Pakka PDF invoices & sales list |
+| udhaar khata app | Not verified | High | Transactional / Problem | High (Dukaan Sathi, Udhar Khata, Khatabook ecosystem) | High | High | Good [PRD/FT]: Customer Khata + Advance Credit (no WA auto-reminder) |
+| bahi khata app | Not verified | High | Problem-Solving | Very High (Khatabook, Udhar Bahi Khata [S4][S16]) | Very High | Medium-High | Good [PRD]: Digital Khata + Sales/Supplier ledgers |
+| bill banane wala app | Not verified | Very High | Transactional (Hinglish) | Medium (Dukaan Sathi, Baniya Buddy, TradeOn [S10][S11][S13]) | Low-Moderate | High | Strong [PRD]: Fast counter POS + Hindi UI |
+| dukaan management app | Not verified | Very High | Transactional (Hinglish) | Low (observed in TradeOn [S13]) | Low | Medium-High | Strong [PRD]: All-in-one shop app in EN/HI |
+| udhaar hisab app | Not verified | High | Problem-Solving (Hinglish) | Low-Medium (Clear Hisab [S12]) | Low-Moderate | Medium-High | Good [PRD/FT]: Customer Khata + partial payment tracking |
+| offline billing and stock app | Not verified | Very High | Feature-Specific | Low-Medium (Kirana Store Billing & Stock [S9]) | Low | High | Strong [PRD]: Offline POS + RETAIL/BULK stock ledger |
+| stock management app | Not verified | High | Feature-Specific | High (Swipe, OkCredit, TradeOn, Stock Register) | High | Medium-High | Good [PRD]: Whole-number packaged stock + low-stock alerts (no barcode) |
+| supplier ledger app | Not verified | High | Feature-Specific | Low-Medium (OkCredit, Dukaan AI, Udhar Khata [S6][S17][S24]) | Low | Medium | Very Strong [PRD]: Supplier Ledger + POs + Returns |
+| purchase order app for shop | Not verified | High | Feature-Specific | Low-Medium (Smart Kirana, Swipe, Stock Register [S3][S15][S18]) | Low | Medium | Very Strong [PRD]: Auto Restock POs + idempotent receiving |
+| retail billing app | Not verified | High | Transactional | High (Vyapar, Swipe, Kirana Billing App [S1][S3][S21]) | High | High | Strong [PRD]: Retail POS + customRate override |
+| billing app for small business | Not verified | Medium-High | Transactional | Very High (Vyapar, myBillBook, Swipe, Billty, Zobaze) | Very High | High | Moderate-High [PRD]: Best for small retail, not B2B services |
+| inventory management app | Not verified | Medium-High | Feature-Specific | Very High (Zoho, myBillBook, Vyapar, Swipe) | Very High | Medium | Moderate [PRD]: Lacks barcode/multi-godown/expiry |
+| offline billing app without login | Not verified | Very High | Feature-Specific | Low (concept in Dukaan Sathi & BillBox [S10][S28]) | Low | Medium-High | Very Strong [PRD]: Zero mandatory cloud login + PIN lock |
+
+================================================================================
+SECTION 10: NEGATIVE / IRRELEVANT KEYWORDS (DO NOT TARGET)
+================================================================================
+
+Targeting any keyword below violates evidence-based ASO because it promises capabilities NOT documented in DukaanPilot's supplied December 2026 PRD [PRD] or attracts mismatched users who will uninstall immediately:
+
+1. Unsupported Hardware & Scanning Terms:
+   - "barcode billing app", "barcode scanner POS", "QR barcode stock app" — Camera barcode scanning is Not documented in PRD [PRD].
+   - "thermal printer billing app", "Bluetooth receipt printer app", "58mm / 80mm POS print" — PRD documents Android Print Manager PDF printing only [PRD].
+
+2. Unsupported Statutory GST & Enterprise Accounting Terms:
+   - "e-way bill app", "e-invoice app", "GSTR-1 / GSTR-3B filing app", "HSN SAC billing", "IGST billing", "Tally in mobile", "CA accounting / balance sheet / payroll app" — PRD documents intra-state CGST/SGST calculation and shop GSTIN display only [PRD].
+
+3. Unsupported Cloud, Multi-Device & Staff Terms:
+   - "cloud billing app", "multi-device sync", "multi-branch / multi-godown inventory", "staff management / cashier roles app", "desktop + mobile billing" — Cloud sync, multi-device, and staff roles are Not documented in PRD [PRD].
+
+4. Unsupported Automation, AI & Messaging Terms:
+   - "AI billing app", "AI voice billing", "AI restock / AI inventory", "bill photo OCR scanner" — PRD specifies rule-based Auto Restock only; never claim AI [PRD].
+   - "WhatsApp auto payment reminder", "bulk SMS khata reminder" — 1-tap WhatsApp/SMS Khata due reminders are Not documented in PRD (PDF share via FileProvider only) [PRD].
+
+5. Unsupported Fintech & Payment-Gateway Terms:
+   - "instant business loan app", "merchant loan", "UPI QR soundbox / dynamic UPI payment collection" — DukaanPilot has no lending or payment gateway integration [PRD].
+
+6. Unsupported Product-Type & Audience Mismatch Terms:
+   - "loose grocery weight billing (kg / gram / litre)", "sabzi mandi / dairy fractional billing", "pharmacy / medical expiry batch billing", "restaurant KOT / cafe POS" — PRD Room v9 uses whole-number packaged RETAIL/BULK units (Migration v6->v7); fractional weight, expiry/batch, and restaurant KOT are Not documented [PRD].
+   - "personal expense tracker", "budget app", "EMI / SIP calculator" — Wrong audience intent (non-retail personal finance).
+
+7. Competitor Trademark / Policy-Risk Terms:
+   - "Khatabook", "Vyapar", "myBillBook", "OkCredit", "Swipe", "Tally" — Must never be placed in Play Store metadata (Google Play policy violation risk).
+
+================================================================================
+SECTION 11: TOP 20 RECOMMENDED KEYWORD CANDIDATES
+================================================================================
+
+All 20 candidates are strictly supported by DukaanPilot's supplied December 2026 PRD [PRD]. Search Volume & Numerical Difficulty: Not verified for all 20.
+
+1. kirana billing app
+   - Category: Primary | Language: English/Hinglish | Intent: Transactional / App-Seeking
+   - Product Relevance: Very High (exact target user + core POS billing [PRD])
+   - Competitor Usage Evidence: Observed verbatim in Dukaan Sathi [S10], Baniya Buddy [S11], Kirana Billing App [S21]
+   - Opportunity Assessment: High — strong niche fit with lower incumbent title dominance than "GST billing app"
+   - Evidence Confidence: High (Observed Play Store India usage)
+   - Source URL: https://play.google.com/store/apps/details?id=com.kiranacalculator.app
+
+2. kirana store billing
+   - Category: Primary | Language: English/Hinglish | Intent: Transactional / App-Seeking
+   - Product Relevance: Very High (Kirana counter billing + stock [PRD])
+   - Competitor Usage Evidence: Observed verbatim in title of "Kirana Store Billing & Stock" [S9]
+   - Opportunity Assessment: High — direct Kirana intent with moderate competition
+   - Evidence Confidence: High (Observed Play Store listing title)
+   - Source URL: https://play.google.com/store/apps/details?id=com.app.kiaranastore&hl=en
+
+3. offline billing app
+   - Category: Primary | Language: English | Intent: Transactional / Feature-Specific
+   - Product Relevance: Very High (offline-first core ops; guardrail: AdMob uses INTERNET [PRD])
+   - Competitor Usage Evidence: Observed verbatim in Baniya Buddy [S11], MOPX [S25], Kirana Calculator [S26]
+   - Opportunity Assessment: Very High — cloud-first incumbents (myBillBook, Swipe) do not anchor titles here
+   - Evidence Confidence: High (Observed across multiple India Play listings)
+   - Source URL: https://play.google.com/store/apps/details?id=com.infinitycodeworks.baniyabuddy&hl=en_IN
+
+4. shop management app
+   - Category: Primary | Language: English | Intent: Transactional / App-Seeking
+   - Product Relevance: Very High (covers Billing + Stock + Khata + Orders + Restock [PRD])
+   - Competitor Usage Evidence: Observed verbatim in DukaanPro [S14], Smart Kirana Store [S15], ShopFolio [S7]
+   - Opportunity Assessment: High — captures all-in-one shopkeeper intent without GST-filing mismatch
+   - Evidence Confidence: High (Observed across multiple India Play listings)
+   - Source URL: https://play.google.com/store/apps/details?id=com.assamweb.dukaan_pro
+
+5. bill book app
+   - Category: Primary | Language: English | Intent: Transactional / App-Seeking
+   - Product Relevance: High (Pakka PDF invoicing & sales register [PRD])
+   - Competitor Usage Evidence: Observed in Vyapar short desc [S1], ShopFolio title [S7], myBillBook [S2], Dukaan Sathi [S10]
+   - Opportunity Assessment: Medium-High — competitive but essential non-branded Indian retail term
+   - Evidence Confidence: High (Observed across direct & emerging competitors)
+   - Source URL: https://play.google.com/store/apps/details?id=com.yaaa.budgettracker
+
+6. udhaar khata app
+   - Category: Secondary (Khata) | Language: Hinglish | Intent: Transactional / Problem-Solving
+   - Product Relevance: High (Customer Khata [PRD]; Advance Credit & cancellation reversal founder-tested [FT])
+   - Competitor Usage Evidence: Observed verbatim in Dukaan Sathi [S10]; "udhaar khata" in Kirana Store Billing & Stock [S9]
+   - Opportunity Assessment: Medium-High — competitive, best paired with billing/offline qualifiers
+   - Evidence Confidence: High (Observed Play Store India usage)
+   - Source URL: https://play.google.com/store/apps/details?id=com.kiranacalculator.app
+
+7. bill banane wala app
+   - Category: Hindi/Hinglish | Language: Hinglish | Intent: Transactional / App-Seeking
+   - Product Relevance: Very High (fast counter POS + Hindi UI support [PRD])
+   - Competitor Usage Evidence: Observed verbatim in Dukaan Sathi [S10], Baniya Buddy [S11], TradeOn [S13]
+   - Opportunity Assessment: High — natural Tier-2/Tier-3 Indian search phrasing, ignored by corporate GST titles
+   - Evidence Confidence: High (Observed across 3 independent India Play listings)
+   - Source URL: https://play.google.com/store/apps/details?id=com.tradeon.ai
+
+8. dukaan management app
+   - Category: Hindi/Hinglish | Language: Hinglish | Intent: Transactional / App-Seeking
+   - Product Relevance: Very High (directly echoes DukaanPilot brand + full shop workflow [PRD])
+   - Competitor Usage Evidence: Observed verbatim in TradeOn Play listing [S13]
+   - Opportunity Assessment: High — low observed title saturation in India listings
+   - Evidence Confidence: Medium-High (Observed in 1 India listing; search volume Not verified)
+   - Source URL: https://play.google.com/store/apps/details?id=com.tradeon.ai
+
+9. dukaan billing app
+   - Category: Secondary (Retail/Kirana) | Language: Hinglish | Intent: Transactional / App-Seeking
+   - Product Relevance: Very High (shop counter billing + Pakka PDF [PRD])
+   - Competitor Usage Evidence: Observed verbatim in Baniya Buddy Play listing [S11]
+   - Opportunity Assessment: High — natural Hinglish bridge between "dukaan" and "billing app"
+   - Evidence Confidence: Medium-High (Observed in India Play listing; search volume Not verified)
+   - Source URL: https://play.google.com/store/apps/details?id=com.infinitycodeworks.baniyabuddy&hl=en_IN
+
+10. offline billing and stock app
+    - Category: Long-Tail | Language: English | Intent: Feature-Specific
+    - Product Relevance: Very High (exact offline POS + RETAIL/BULK inventory scope [PRD])
+    - Competitor Usage Evidence: Observed in Kirana Store Billing & Stock short desc ("Offline billing, stock and uddhar") [S9]
+    - Opportunity Assessment: Very High — low competition, high feature alignment
+    - Evidence Confidence: High (Observed Play Store India short description)
+    - Source URL: https://play.google.com/store/apps/details?id=com.app.kiaranastore&hl=en
+
+11. retail billing app
+    - Category: Secondary (Billing) | Language: English | Intent: Transactional / App-Seeking
+    - Product Relevance: High (retail POS cart + customRate bargaining override [PRD])
+    - Competitor Usage Evidence: Observed in Kirana Billing App [S21], Vyapar ("Billing software for retail shop") [S1], Swipe [S3]
+    - Opportunity Assessment: Medium — high relevance, moderate-to-high competition
+    - Evidence Confidence: High (Observed across direct & niche listings)
+    - Source URL: https://play.google.com/store/apps/details?id=retail.kirana.billing.software&hl=en_IN
+
+12. stock management app
+    - Category: Secondary (Inventory) | Language: English | Intent: Feature-Specific
+    - Product Relevance: High (packaged stock ledger, RETAIL/BULK tiers, low-stock alerts [PRD])
+    - Competitor Usage Evidence: Observed verbatim in TradeOn [S13]; "Stock Management" in Swipe [S3], OkCredit [S6]
+    - Opportunity Assessment: Medium — high competition; pair with "kirana" or "offline" for faster traction
+    - Evidence Confidence: High (Observed across multiple India Play listings)
+    - Source URL: https://play.google.com/store/apps/details?id=com.tradeon.ai
+
+13. bahi khata app
+    - Category: Hindi/Hinglish | Language: Hinglish | Intent: Problem-Solving
+    - Product Relevance: High (digital Customer Khata & Supplier Ledger [PRD])
+    - Competitor Usage Evidence: Observed verbatim in Khatabook [S4], Udhar Bahi Khata [S16], Dukaan Sathi [S10]
+    - Opportunity Assessment: Medium — strong Indian cultural familiarity, high competition from Khatabook
+    - Evidence Confidence: High (Observed across top and niche India listings)
+    - Source URL: https://play.google.com/store/apps/details?id=com.marketingtech.udharbahikhata
+
+14. udhaar hisab app
+    - Category: Hindi/Hinglish | Language: Hinglish | Intent: Problem-Solving
+    - Product Relevance: High (Customer Khata credit/partial payments [PRD/FT])
+    - Competitor Usage Evidence: Observed verbatim in Clear Hisab short description [S12]
+    - Opportunity Assessment: Medium-High — lower competition than "khata book" with natural Hinglish intent
+    - Evidence Confidence: Medium-High (Observed in Play listing; search volume Not verified)
+    - Source URL: https://play.google.com/store/apps/details?id=com.clearhisab
+
+15. dukaan ka hisaab
+    - Category: Hindi/Hinglish | Language: Hinglish | Intent: Problem-Solving
+    - Product Relevance: High (daily sales, Khata, supplier payables, PDF reports [PRD])
+    - Competitor Usage Evidence: Observed verbatim in Dukaan Sathi [S10]
+    - Opportunity Assessment: Medium-High — strong colloquial Hindi/Hinglish phrasing for solo shopkeepers
+    - Evidence Confidence: Medium-High (Observed in India Play listing; search volume Not verified)
+    - Source URL: https://play.google.com/store/apps/details?id=com.kiranacalculator.app
+
+16. kirana store management app
+    - Category: Long-Tail | Language: English/Hinglish | Intent: Transactional / App-Seeking
+    - Product Relevance: Very High (exact target store type + full operational scope [PRD])
+    - Competitor Usage Evidence: Observed components in Smart Kirana Store ("shop management app built for small kirana") [S15] & DukaanPro [S14]
+    - Opportunity Assessment: High — low competition, high conversion intent
+    - Evidence Confidence: Medium-High (Observed components in India listings)
+    - Source URL: https://play.google.com/store/apps/details?id=com.smartstore.kirana
+
+17. supplier ledger app
+    - Category: Secondary (Supplier) | Language: English | Intent: Feature-Specific
+    - Product Relevance: Very High (Supplier Ledger + POs + Goods Receiving + Supplier Returns [PRD])
+    - Competitor Usage Evidence: Observed "supplier ledger" in Dukaan AI [S24], "सप्लायर खाता" in Udhar Khata [S17], supplier tracking in OkCredit [S6]
+    - Opportunity Assessment: High — under-targeted niche capability where DukaanPilot has deep PRD support
+    - Evidence Confidence: Medium (Observed component usage; exact phrase search volume Not verified)
+    - Source URL: https://play.google.com/store/apps/details?id=com.aistudio.udharkhata.ledger
+
+18. purchase order app for shop
+    - Category: Long-Tail (Restock/PO) | Language: English | Intent: Feature-Specific
+    - Product Relevance: Very High (Auto Restock -> Supplier POs -> Idempotent Receiving [PRD])
+    - Competitor Usage Evidence: Observed "Purchase orders and supplier management" in Smart Kirana Store [S15], Swipe [S3], Stock Register [S18]
+    - Opportunity Assessment: High — differentiates DukaanPilot from basic Khata-only and calculator apps
+    - Evidence Confidence: Medium (Observed feature language; exact long-tail volume Not verified)
+    - Source URL: https://play.google.com/store/apps/details?id=com.smartstore.kirana
+
+19. offline billing app without login
+    - Category: Long-Tail (Privacy/Offline) | Language: English | Intent: Feature-Specific
+    - Product Relevance: Very High (zero mandatory cloud login + SQLCipher local DB + PIN lock [PRD])
+    - Competitor Usage Evidence: Observed value prop in Dukaan Sathi ("without any account") [S10] & BillBox ("no login required") [S28]
+    - Opportunity Assessment: High — directly exploits OTP/account-deletion friction noted in Step 2 competitor reviews
+    - Evidence Confidence: Medium (Concept observed in listings; exact phrase is Research Hypothesis)
+    - Source URL: https://play.google.com/store/apps/details?id=com.yami.billbox&hl=en_IN
+
+20. किराना स्टोर बिलिंग ऐप (Kirana Store Billing App — Devanagari Hindi)
+    - Category: Hindi (Localized) | Language: Hindi (Devanagari) | Intent: Transactional / App-Seeking
+    - Product Relevance: Very High (DukaanPilot includes runtime Hindi UI via values-hi [PRD])
+    - Competitor Usage Evidence: Observed Devanagari Hindi retail terms ("किराना स्टोर", "बिलिंग ऐप", "बिल बुक", "स्टॉक", "ऑफ़लाइन") in ShopFolio hl=hi listing [S8]
+    - Opportunity Assessment: High — strong fit for dedicated hi-IN Play Store localization (less crowded than English)
+    - Evidence Confidence: Medium-High (Observed Hindi listing components; exact phrase volume Not verified)
+    - Source URL: https://play.google.com/store/apps/details?id=com.yaaa.budgettracker&hl=hi
+
+================================================================================
+SECTION 12: SOURCE REGISTER WITH URLS AND ACCESS DATES
+================================================================================
+
+(All sources accessed on 14 December 2026. All URLs validated — zero malformed or Google search URLs.)
+
+[S1]  Vyapar — Google Play India Listing (hl=en_IN): https://play.google.com/store/apps/details?id=in.android.vyapar&hl=en_IN | Accessed: 14 Dec 2026 | Proves: Exact Play title, short description, long description keywords, 4.9 star, 1Cr+ downloads.
+[S2]  myBillBook — Google Play India Listing (hl=en_IN): https://play.google.com/store/apps/details?id=com.valorem.flobooks&hl=en_IN | Accessed: 14 Dec 2026 | Proves: Exact Play title, short description, long description keywords, 4.4 star, 1Cr+ downloads.
+[S3]  Swipe — Google Play India Listing (hl=en_IN): https://play.google.com/store/apps/details?id=in.swipe.app&hl=en_IN | Accessed: 14 Dec 2026 | Proves: Exact Play title, short description, long description keywords, 5.0 star, 10L+ downloads.
+[S4]  Khatabook — Google Play India Listing (hl=en_IN): https://play.google.com/store/apps/details?id=com.vaibhavkalpe.android.khatabook&hl=en_IN | Accessed: 14 Dec 2026 | Proves: Exact Play title ("Khatabook Credit Account Book") and opening "bahi khata app / hisab-kitab / Instant Loans" themes (short desc Not verified).
+[S5]  Khatabook — Official Website: https://khatabook.com/ | Accessed: 14 Dec 2026 | Proves: Official product positioning for Khata, billing, stock, and offline/online mode.
+[S6]  OkCredit — Google Play India Listing (hl=en_IN): https://play.google.com/store/apps/details?id=in.okcredit.merchant&hl=en_IN | Accessed: 14 Dec 2026 | Proves: Exact Play title, short description, and long description keywords (Ledger/Khata, UPI, kacha/pakka/GST bill, Stock, Loans, Offline).
+[S7]  ShopFolio / Bill Book: Billing & Budget — Google Play Listing (en): https://play.google.com/store/apps/details?id=com.yaaa.budgettracker | Accessed: 14 Dec 2026 | Proves: Exact title, short description, and 100% offline bill book + shop management + budget positioning.
+[S8]  ShopFolio / Bill Book: Billing & Budget — Google Play Hindi Listing (hl=hi): https://play.google.com/store/apps/details?id=com.yaaa.budgettracker&hl=hi | Accessed: 14 Dec 2026 | Proves: Observed Devanagari Hindi retail billing/inventory/offline terminology on Google Play.
+[S9]  Kirana Store Billing & Stock — Google Play Listing (en): https://play.google.com/store/apps/details?id=com.app.kiaranastore&hl=en | Accessed: 14 Dec 2026 | Proves: Exact title, short description ("Offline billing, stock and uddhar for Kirana shops"), and offline Kirana positioning.
+[S10] Dukaan Sathi: Bill & Khata — Google Play Listing: https://play.google.com/store/apps/details?id=com.kiranacalculator.app | Accessed: 14 Dec 2026 | Proves: Observed India Play usage of "kirana billing app", "bill banane wala app", "udhaar khata app", "dukaan ka hisaab", "without any account".
+[S11] Simple Invoice Maker / Baniya Buddy — Google Play India Listing: https://play.google.com/store/apps/details?id=com.infinitycodeworks.baniyabuddy&hl=en_IN | Accessed: 14 Dec 2026 | Proves: Observed usage of "offline billing app", "bill banane wala app", "kirana billing app", "dukaan billing app".
+[S12] Clear Hisab — Google Play Listing: https://play.google.com/store/apps/details?id=com.clearhisab | Accessed: 14 Dec 2026 | Proves: Observed exact Hinglish phrase "Udhaar hisab app" in Play Store short description.
+[S13] TradeOn Billing & Invoice App — Google Play Listing: https://play.google.com/store/apps/details?id=com.tradeon.ai | Accessed: 14 Dec 2026 | Proves: Observed India Play usage of "dukaan management app", "bill banane wala app", "stock management app", "hisaab kitab app".
+[S14] DukaanPro Shop Manager — Google Play Listing: https://play.google.com/store/apps/details?id=com.assamweb.dukaan_pro | Accessed: 14 Dec 2026 | Proves: Observed usage of "shop management app", "kirana stores", "works offline".
+[S15] Smart Kirana Store — Google Play Listing: https://play.google.com/store/apps/details?id=com.smartstore.kirana | Accessed: 14 Dec 2026 | Proves: Observed usage of "shop management app", "kirana", "purchase orders and supplier management", "works offline".
+[S16] Udhar Bahi Khata — Google Play Listing: https://play.google.com/store/apps/details?id=com.marketingtech.udharbahikhata | Accessed: 14 Dec 2026 | Proves: Observed usage of "udhar khata", "bahi khata app", "hisab kitab app", "len den app".
+[S17] Udhar Khata: Hisab & Vyaaj — Google Play Listing: https://play.google.com/store/apps/details?id=com.aistudio.udharkhata.ledger | Accessed: 14 Dec 2026 | Proves: Observed Devanagari Hindi terms "उधार खाता ऐप", "बही खाता", "सप्लायर खाता", "कच्चा बिल".
+[S18] Stock Register — Google Play India Listing: https://play.google.com/store/apps/details?id=stock.register.godown.stock.record.shop.stock.ledger&hl=en_IN | Accessed: 14 Dec 2026 | Proves: Observed usage of "stock register", "inventory billing app", "aavak javak book", "Purchase Order".
+[S19] FastKhata — Google Play Listing (hl=es_US): https://play.google.com/store/apps/details?id=com.powerusers.fastkhata&hl=es_US | Accessed: 14 Dec 2026 | Proves: Observed Hinglish string "Dukaan ka khata" in non-IN locale snippet (India usage Not verified).
+[S20] DigiKhata — Google Play Listing (gl=PK): https://play.google.com/store/apps/details/DigiKhata_Easy_Digital_Khata?id=com.androidapp.digikhata&hl=en&gl=PK | Accessed: 14 Dec 2026 | Proves: Regional PK listing usage of "Stock ka Hisab Kitab" (India exact usage Not verified).
+[S21] Kirana Billing App: Retail POS — Google Play India Listing: https://play.google.com/store/apps/details?id=retail.kirana.billing.software&hl=en_IN | Accessed: 14 Dec 2026 | Proves: Observed usage of "kirana billing app", "retail billing", "udhaar khata".
+[S22] Zobaze POS — Google Play Listing: https://play.google.com/store/apps/details?id=com.zobaze.pos&hl=sv | Accessed: 14 Dec 2026 | Proves: Observed usage of "Billing app for small business with POS system & inventory management".
+[S23] Billty: GST Invoice & Billing — Google Play Listing: https://play.google.com/store/apps/details?id=com.billty.app | Accessed: 14 Dec 2026 | Proves: Observed usage of "Billing App for Small Business India" and "Inventory management app".
+[S24] Dukaan AI — Google Play Listing: https://play.google.com/store/apps/details?id=com.dukaan.ai | Accessed: 14 Dec 2026 | Proves: Observed usage of "billing, udhar khata and stock", "supplier ledger" (and AI features DukaanPilot must NOT claim).
+[S25] MOPX: Offline Billing & POS — Google Play Listing: https://play.google.com/store/apps/details?id=com.arpanpatra.mopx&hl=en_SG | Accessed: 14 Dec 2026 | Proves: Observed usage of "free offline billing app", "kirana and general stores".
+[S26] Kirana Calculator — Google Play Listing: https://play.google.com/store/apps/details?id=com.io.kiranacalculator | Accessed: 14 Dec 2026 | Proves: Observed usage of "Offline Billing App", "digital bill book", "Udhar ledger".
+[S27] Dukan Khata — Google Play Listing: https://play.google.com/store/apps/details?id=com.haidersdevelopers.dukankhata | Accessed: 14 Dec 2026 | Proves: Observed usage of "Dukan Khata", "POS Billing", "Shop Management System".
+[S28] BillBox: POS, Billing & Stock — Google Play India Listing: https://play.google.com/store/apps/details?id=com.yami.billbox&hl=en_IN | Accessed: 14 Dec 2026 | Proves: Observed usage of "100% offline billing app", "no login required".
+
+Internal Reference Documents (Untouched):
+[PRD] Supplied PRD: "DUKAANPILOT_PRD_AND_FEATURE_LIST (1).md" (v1.1, Room v9, 17 tables, Dec 2026; not verified by external code/APK audit).
+[FT]  Founder's Limited Single-Scenario Live Tests (14 Dec 2026: 5 bottom tabs; cancelled invoice reversal; Advance Credit ₹5).
+
+================================================================================
+SECTION 13: UNVERIFIED DATA AND RESEARCH LIMITATIONS
+================================================================================
+
+The following metrics could NOT be verified with ₹0 automated public search tools and are explicitly labeled "Not verified":
+1. Monthly search volume for all 20 recommended keywords and all secondary/Hinglish phrases: Not verified.
+2. Numerical Google Play keyword difficulty scores (0–100) and live Play Store ranking positions: Not verified.
+3. Live India mobile Google Play Store search autocomplete dropdown suggestions: Not verified.
+4. Google Trends India relative interest comparison & Google Ads Keyword Planner ranges: Not verified.
+5. Khatabook's exact Google Play India short description: Not verified.
+6. Conversion rates, store listing visitor counts, and install velocity of competitors: Not verified.
+7. India-specific Play Store listing adoption of exact strings "dukaan ka khata", "dukan management app", and "stock ka hisab": Not verified (treated as Research Hypotheses / non-IN regional observations until confirmed via live Play autocomplete).
+
+================================================================================
+SECTION 14: FINAL RESEARCH CONCLUSIONS
+================================================================================
+
+Strategic Keyword Takeaway (Pre-Positioning Only — Step 4 Not Started):
+DukaanPilot's strongest ₹0 organic Play Store opportunity is NOT in fighting 1Cr+ GST-compliance apps on "GST billing app / e-way bill" or 10Cr+ fintech apps on "Khata book / loans." Its verified PRD strengths align directly with the intersection of (1) Kirana & shop management, (2) offline-first billing + stock + udhaar khata without mandatory login, (3) packaged retail/bulk inventory + supplier POs/restock, and (4) natural Hinglish/Hindi counter terminology ("bill banane wala app", "dukaan management app", "udhaar khata app", "किराना स्टोर बिलिंग ऐप").
+
+--------------------------------------------------------------------------------
+COMPLETION HANDOFF & FOUNDER CHECKPOINT
+--------------------------------------------------------------------------------
+1. Research Completion Status:
+   - Step 3 (Deep Keyword Research — V1) is COMPLETE and saved as "DukaanPilot Step3 Deep Keyword Research Report V1.txt".
+   - Status: Pending independent audit and founder approval. Step 4 has not started. Step 1 and Step 2 remain untouched.
+
+2. Key Limitations:
+   - Zero numerical search volumes, difficulty scores, or live Play Store autocomplete rankings are claimed ("Not verified") to preserve ₹0 factual integrity.
+   - Product-to-keyword fit is grounded strictly in supplied PRD [PRD] and limited single-scenario founder tests [FT] (no external code/APK audit).
+
+3. Sources Requiring Further Verification (Free 5-Minute Manual Check in India):
+   - Live Google Play Store search-bar autocomplete on an Indian Android phone for: "kirana billing", "offline billing", "dukaan", "udhaar hisab", "stock ka hisab", and "bill banane wala".
+   - Free Google Trends (India, Past 12 Months) comparison across top 5 primary English vs. Hinglish terms.
+   - Khatabook's live India Play Store short description (currently Not verified).
+
+4. Questions Needing Founder Approval Before Step 4:
+   - Question 1: Do you want to verify the 5-minute manual Play Store autocomplete check on your Android phone in India now to upgrade Hinglish hypotheses ("stock ka hisab", "dukaan ka khata") before locking Step 3, OR proceed to independent audit of Step 3 V1 as-is?
+   - Question 2: Are you planning to maintain a dedicated Hindi (hi-IN) Play Store localization alongside English (en-IN) at launch so we can plan Devanagari Hindi keywords cleanly in later steps?
